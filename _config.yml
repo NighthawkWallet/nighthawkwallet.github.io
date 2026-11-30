@@ -80,7 +80,7 @@ device_color                              : black                               
 
 body_background_color                     : "#0c1016"
 
-link_color                                : "#e7a08a"
+link_color                                : "#5ce1ff"
 
 app_title_color                           : "#f4f1ea"
 app_price_color                           : "#c5ced6"
@@ -89,10 +89,10 @@ app_description_color                     : "#f4f1ea"
 feature_title_color                       : "#f4f1ea"
 feature_text_color                        : "#b7c0c8"
 
-feature_icons_foreground_color            : "#e7a08a"
+feature_icons_foreground_color            : "#5ce1ff"
 feature_icons_background_color            : "#1a212b"
 
-social_icons_foreground_color             : "#e7a08a"
+social_icons_foreground_color             : "#5ce1ff"
 social_icons_background_color             : "#1a212b"
 
 footer_text_color                         : "#8b95a1"
