@@ -6,6 +6,12 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.2.02 (2026-11-28)**
+- Android upgrades opt-in UnifOMR to v2 (Param2 RLWE and a raw-NTT detection key) with streaming Batch PIR, two RPCs per matched window.
+- Default compact-block sync omits unused OMR clues and aligns 1024-block trial windows.
+- Streaming Batch PIR is blocked on the BLE mesh allowlist, and Review & Send shows the active sync method.
+- Proto 2.2.0 lockstep with lightwalletd 0.3.16, blackhawk 0.4.0, Moonshine 3.2.2, and Desktop 3.2.2.
+
 ## **Version 3.2.01 (2026-11-28)**
 - Extracts the shared DarkFi UniFFI and UnifOMR core into standalone MIT [`blackhawk`](https://github.com/nighthawk-apps/blackhawk) (`0.3.1`) + crates.io-ready `blackhawk-unifomr`.
 - Adds optional wallet-level Double Ratchet forward secrecy (`NHDR1:` / `&dr=1` contact cards) for Nighthawk DarkIRC direct messages while maintaining full backward compatibility with upstream DarkIRC peers.
