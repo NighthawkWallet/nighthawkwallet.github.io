@@ -6,6 +6,23 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.2.05 (2026-12-01)**
+- Android receive stays blank when the wallet cannot read an address (including when native FFI falls back to the stub) and migrates a saved retired ngrok endpoint to `testnet.lightwalletd.com`.
+- iOS stays locked when the PIN Keychain read fails or cannot be decoded, and migrates a saved retired ngrok endpoint to `testnet.lightwalletd.com`.
+- Desktop and Moonshine rewrite a saved ngrok Studio URL (including `:443`) to `https://testnet.lightwalletd.com` and the current pin.
+- lightwalletd `0.3.17` keeps pre-broadcast payment clues/metadata when confirm fails with a transport or non-connection RPC error instead of proving the transaction is absent.
+- Lockstep: Android and iOS `3.2.05` (`30200805`), desktop and Moonshine `3.2.5`, lightwalletd `0.3.17`. Blackhawk stays `0.4.2`.
+
+## **Version 3.2.04 (2026-12-01)**
+- Default testnet lightwalletd stays `https://testnet.lightwalletd.com` with the Cloudflare leaf pin on Android, iOS, desktop, and Moonshine.
+- Moonshine rewrites a saved ngrok Studio URL to that endpoint.
+- Opt-in UnifOMR copy names the `unifomr` lightwalletd build.
+- Lockstep: Android and iOS `3.2.04` (`30200804`), desktop and Moonshine `3.2.4`, Blackhawk `0.4.2`, lightwalletd `0.3.16`.
+
+## **Version 3.2.03 (2026-12-01)**
+- Android only. Default testnet lightwalletd is `https://testnet.lightwalletd.com` (Cloudflare Tunnel) with the updated TLS pin.
+- Retires the legacy ngrok Studio preset. Loopback and custom servers remain in Settings.
+
 ## **Version 3.2.02 (2026-11-28)**
 - Android upgrades opt-in UnifOMR to v2 (Param2 RLWE and a raw-NTT detection key) with streaming Batch PIR, two RPCs per matched window.
 - Default compact-block sync omits unused OMR clues and aligns 1024-block trial windows.
