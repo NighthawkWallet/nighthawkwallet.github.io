@@ -6,6 +6,13 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.2.06 (2026-12-02)**
+- Wide windows use a left rail. iPad is a native layout. The selection bar stays on the rail's left edge.
+- Chat text uses IBM Plex. Kenney sounds play for chat, connect, send, and receive.
+- New recovery phrases use 22 distinct words. Older phrases that repeat a word still restore.
+- Testnet sync defaults to the TLS host. Clients send a gRPC content type Cloudflare will proxy.
+- Lockstep: Android and iOS 3.2.06 (`30200806`), desktop and Moonshine 3.2.6, lightwalletd 0.3.18. Blackhawk stays 0.4.2.
+
 ## **Version 3.2.05 (2026-12-01)**
 - Android receive stays blank when the wallet cannot read an address (including when native FFI falls back to the stub) and migrates a saved retired ngrok endpoint to `testnet.lightwalletd.com`.
 - iOS stays locked when the PIN Keychain read fails or cannot be decoded, and migrates a saved retired ngrok endpoint to `testnet.lightwalletd.com`.
