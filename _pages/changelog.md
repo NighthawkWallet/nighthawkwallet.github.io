@@ -6,6 +6,11 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.2.07 (2026-12-05)**
+- Android and iOS `3.2.07` (`30200807`). Trial decryption stays the default and does not write the Money tree.
+- A spend rebuilds that tree from genesis and checks the root against lightwalletd before sending.
+- UnifOMR stays opt-in. Desktop and Moonshine stay `3.2.6`. lightwalletd stays `0.3.18`. Blackhawk stays `0.4.3`.
+
 ## **Version 3.2.06 (2026-12-02)**
 - Wide windows use a left rail. iPad is a native layout. The selection bar stays on the rail's left edge.
 - Chat text uses IBM Plex. Kenney sounds play for chat, connect, send, and receive.
