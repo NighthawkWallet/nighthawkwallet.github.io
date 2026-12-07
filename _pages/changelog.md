@@ -6,6 +6,11 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.2.09 (2026-12-07)**
+- Android and iOS `3.2.09` (`30200809`). A new wallet reads the lightwalletd tip and stores the last 1000-block checkpoint behind it, so a restore does not scan from genesis.
+- Two-phone audio and video calls link on a direct path, including after Home. Call notifications do not show the contact name. The default call path still needs a relay server before it can connect.
+- Desktop and Moonshine `3.2.9`. Blackhawk `0.4.4`. lightwalletd `0.3.20` keeps a payment clue when a broadcast reply is lost.
+
 ## **Version 3.2.07 (2026-12-05)**
 - Android and iOS `3.2.07` (`30200807`). Trial decryption stays the default and does not write the Money tree.
 - A spend rebuilds that tree from genesis and checks the root against lightwalletd before sending.

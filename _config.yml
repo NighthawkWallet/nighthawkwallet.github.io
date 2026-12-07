@@ -46,6 +46,14 @@ features                                  :
     description                           : In-process chat on phone and desktop. Public channels and encrypted direct messages stay on the device.
     fontawesome_icon_name                 : comments
 
+  - title                                 : Nighthawk ID
+    description                           : Coming in the next release. A shareable nhid1 name comes from your 22-word seed and is separate from spend keys. The contact card has no wallet address.
+    fontawesome_icon_name                 : id-card
+
+  - title                                 : Voice and video
+    description                           : Coming in the next release, after the two-phone and iOS simulator checks pass. The call is arranged in an encrypted DarkIRC message. Audio and video stay encrypted on the phones and go through a relay by default, so the other person does not see your IP.
+    fontawesome_icon_name                 : phone
+
   - title                                 : Nighthawk Mesh
     description                           : Nearby phones pass an encrypted EventGraph hop over Bluetooth. Share-internet stays off.
     fontawesome_icon_name                 : bluetooth-b
