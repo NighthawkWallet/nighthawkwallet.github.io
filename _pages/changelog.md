@@ -6,6 +6,15 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.2.10 (2026-12-11)**
+- Android and iOS `3.2.10` (`30200810`). Chats between Nighthawk users are post-quantum and resent until delivered; share your card again with existing contacts.
+- Calls can relay through Nym or Tor. Call messages posted in public channels are ignored.
+- Chat restarts cleanly after a network change, and Nym stays connected when you return to the app.
+- With an app PIN, notifications hide messages. Settings are regrouped. Sync shows a scrolling activity timeline.
+- DAO voting works after a restore. Experimental UnifOMR reveals less to the server (light-wallet protocol `3.0.0`).
+- Wallet sync decrypts incoming notes more than twice as fast. With no theme chosen, the app follows your system, and iOS no longer crashes at launch after choosing the Paper theme.
+- Tor runs on Arti 0.49. Desktop and Moonshine `3.2.10` default to Tor. Blackhawk `0.4.5`. lightwalletd `0.3.21`.
+
 ## **Version 3.2.09 (2026-12-07)**
 - Android and iOS `3.2.09` (`30200809`). A new wallet reads the lightwalletd tip and stores the last 1000-block checkpoint behind it, so a restore does not scan from genesis.
 - Two-phone audio and video calls link on a direct path, including after Home. Call notifications do not show the contact name. The default call path still needs a relay server before it can connect.
