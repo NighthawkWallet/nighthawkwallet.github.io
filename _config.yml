@@ -13,7 +13,7 @@ presskit_download_link                    : https://www.nighthawkwallet.com/asse
 app_icon                                  : assets/android-chrome-192x192.png         # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
 app_name                                  : Nighthawk Wallet                          # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 : |-
-  Chat, collaborate, and trade privately. P2P. Encrypted. No data collection.
+  Chat, collaborate, and trade privately. P2P. Encrypted. No data collected.
   Live like it’s 2035.
 app_description                           : Where privacy is proven, not promised.
 
