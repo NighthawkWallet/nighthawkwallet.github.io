@@ -6,6 +6,13 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.3.00 (2026-12-13)**
+- Android and iOS `3.3.00` (`30300800`), desktop `3.3.0`. New original wallpaper.
+- Every screen is translated into all supported languages; the desktop app gains 29 languages, with right-to-left for Hebrew, Urdu and Uyghur.
+- The receive screen reads "DarkFi address to receive funds". Share key moves into the chat + menu as Public Key.
+- The sync timeline flows with network activity and pauses when idle. The Nym prompt is centered and the chat tabs no longer cover the wordmark.
+- Android: fixes a crash when opening View Licenses. F-Droid now builds and signs the app itself.
+
 ## **Version 3.2.10 (2026-12-11)**
 - Android and iOS `3.2.10` (`30200810`). Chats between Nighthawk users are post-quantum and resent until delivered; share your card again with existing contacts.
 - Calls can relay through Nym or Tor. Call messages posted in public channels are ignored.
