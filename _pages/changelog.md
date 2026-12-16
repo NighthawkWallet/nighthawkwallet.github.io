@@ -10,7 +10,7 @@ include_in_header: true
 - Android and iOS `3.3.01` (`30300801`), desktop and Moonshine `3.3.1`. Pick Wallet or Chat as the tab the app opens on; desktop opens on Wallet and remembers your last tab.
 - With an app PIN set, a call can no longer be answered from the notification before you unlock.
 - Calls set to go through Tor or Nym never fall back to a direct connection, and now log in to the built-in Tor or Nym proxy when they relay.
-- Contact cards are always signed and post-quantum on Android, iOS and desktop. An unsigned link adds only a DM key, and a card with a damaged post-quantum key is refused.
+- Contact cards are signed and post-quantum on Android, iOS and desktop, and a card with a damaged post-quantum key is refused. Desktop accepts a signed card or a pasted DM key and refuses unsigned links.
 - Strict UnifOMR sync no longer stalls on some payments, and older DM sessions no longer get stuck. One failed message no longer holds up the rest on desktop.
 - Blackhawk `0.4.6`. lightwalletd `0.3.22` hardens the UnifOMR server against abuse.
 
