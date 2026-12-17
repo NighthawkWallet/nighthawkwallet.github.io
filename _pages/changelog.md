@@ -9,7 +9,8 @@ include_in_header: true
 ## **Version 3.3.02 (2026-12-17)**
 - Android and iOS `3.3.02` (`30300802`), desktop and Moonshine `3.3.2`. Blackhawk `0.4.7`. lightwalletd `0.3.22`.
 - With UnifOMR on, Android, iOS and desktop sync refuse a server digest that lacks the hash used to catch a chain reorg between its two rounds. Moonshine already did.
-- Android: an unsigned contact link saves only the direct-message key and a suggested nickname. It can no longer claim a Nighthawk ID, message epoch or capabilities, so a forged link cannot show another person's safety number. Starting a private chat from a signed card posted in chat keeps that card and its post-quantum key.
+- Android: an unsigned contact link saves only the direct-message key and a suggested nickname. It cannot claim a Nighthawk ID, message epoch or capabilities, and a new key saved under an existing name drops that contact's ID, so a forged link cannot show another person's safety number. iOS already did both. Starting a private chat from a signed card posted in chat keeps that card and its post-quantum key.
+- Android: sending messages in the background no longer stops chat that the app, a call or the keep-alive service is using. The symptom was a missed incoming call shortly after sending a message.
 - iOS refuses messages and calls when a saved contact's stored post-quantum key is damaged, instead of treating that contact as having no post-quantum key.
 - Desktop macOS installers are ad-hoc signed. Developer ID signing runs only when that release is configured for it.
 
