@@ -6,6 +6,11 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.3.03 (2026-12-21)**
+- Android and iOS `3.3.03` (`30300803`), desktop and Moonshine `3.3.3`. Blackhawk `0.4.8`. lightwalletd `0.3.23`.
+- Ships the post-3.3.02 audit pass: mesh and chat hardening on Android and iOS, call relay and RTC fixes, Moonshine wallet DB and sync improvements, and desktop chat relay tests.
+- Blackhawk adds `docs/agent-transact.md` for agents transacting on testnet via public lightwalletd. `blackhawk-scan` moves to zakura-pasta-curves 7.x.
+
 ## **Version 3.3.02 (2026-12-17)**
 - Android and iOS `3.3.02` (`30300802`), desktop and Moonshine `3.3.2`. Blackhawk `0.4.7`. lightwalletd `0.3.22`.
 - With UnifOMR on, Android, iOS and desktop sync refuse a server digest that lacks the hash used to catch a chain reorg between its two rounds. Moonshine already did.
