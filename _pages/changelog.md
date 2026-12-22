@@ -6,6 +6,16 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.3.04 (2026-12-22)**
+- Android and iOS `3.3.04` (`30300804`), desktop and Moonshine `3.3.4`. Blackhawk `0.4.9`. lightwalletd `0.3.24`.
+- Calls on Android and iOS are rebuilt on one shared call engine: steadier audio when packets are lost, and video that adapts to your connection. **Both people need this version to call each other**; 3.3.03 and older cannot call it.
+- The six-digit call safety code now also catches someone relaying the call with stolen contact keys, and a call becomes active only once it has its code.
+- Wallet connections over Tor no longer stall, and a Nym tunnel that stops forwarding is replaced within seconds.
+- If a wallet database cannot be opened, Android keeps it instead of starting a new one, and creating a wallet cannot replace a restored one.
+- Queued chat messages are no longer sent twice or lost on Android and iOS. Desktop no longer switches to a direct connection silently.
+- Moonshine checks the Merkle tree before trusting it and continues an interrupted sync instead of starting over.
+- Blackhawk adds `blackhawk-mcp`, a server that lets an AI agent query the network and, only if you allow it, use a wallet. Trial decryption is the standard sync method everywhere; UnifOMR stays experimental.
+
 ## **Version 3.3.03 (2026-12-21)**
 - Android and iOS `3.3.03` (`30300803`), desktop and Moonshine `3.3.3`. Blackhawk `0.4.8`. lightwalletd `0.3.23`.
 - Ships the post-3.3.02 audit pass: mesh and chat hardening on Android and iOS, call relay and RTC fixes, Moonshine wallet DB and sync improvements, and desktop chat relay tests.
