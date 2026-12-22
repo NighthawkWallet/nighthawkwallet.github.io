@@ -22,7 +22,8 @@ We highly encourage all disclosures to be encrypted to prevent interception and 
 ## Disclaimers
 There are some known areas for improvement:
 
-- This app depends upon related libraries that it uses. There may be bugs.
-- Similar to other cryptocurrency wallets, traffic analysis can potentially compromise user privacy.
-- The wallet relies on the lightwalletd server to provide accurate transaction information, necessitating trust in the server. 
-- This app is a work in progress and will be developed to run exclusively on `mainnet` and may not function correctly on `testnet`.  
+- The apps depend on other libraries. There may be bugs.
+- Traffic analysis can still weaken your privacy. Nym and Tor make it harder, and a direct connection offers no protection against it.
+- The wallet checks the chain of blocks it receives, but relies on its lightwalletd server to show it the newest blocks.
+- The apps run on the DarkFi testnet and are a work in progress. Testnet coins have no value.
+- The full security models are in the repositories: [Android](https://github.com/nighthawk-apps/nighthawk-android-wallet/blob/nighthawk-dark/docs/security-threat-model.md), [iOS](https://github.com/nighthawk-apps/nighthawk-ios-wallet/blob/nighthawk-dark/docs/security-threat-model.md), [desktop](https://github.com/nighthawk-apps/nighthawk-desktop/blob/main/docs/security-threat-model.md).

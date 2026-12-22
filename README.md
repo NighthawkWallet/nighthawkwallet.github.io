@@ -1,105 +1,36 @@
-# Automatic App Landing Page
-**Create and deploy an iOS app landing page on GitHub Pages in only five minutes.**
+# nighthawkwallet.com
 
-Designed for GitHub Pages for super easy set up. 
+The website of Nighthawk Wallet. GitHub Pages builds it with [Jekyll](https://jekyllrb.com) from the `master` branch and serves it at the domain in `CNAME`. A push to `master` is live a minute later.
 
-🔧 Fork this repo
+## What to edit
 
-🗝 Enter iOS App ID in `_config.yml`
+| Change | File |
+|---|---|
+| App description, features, links, colours | `_config.yml` |
+| Release notes | `_pages/changelog.md`, newest first |
+| Privacy policy, terms, disclosure, credits | `_pages/` |
+| Where to report security problems | `.well-known/security.txt` and `_pages/disclosure.md` |
+| Images, icons, press kit | `assets/` |
+| Page structure | `index.html`, `_layouts/`, `_includes/`, `_sass/` |
 
-📲 Upload video preview or screenshot
+When a feature appears or goes, compare the feature list in `_config.yml` with the apps: [Android](https://github.com/nighthawk-apps/nighthawk-android-wallet/blob/nighthawk-dark/docs/app-features.md), [iOS](https://github.com/nighthawk-apps/nighthawk-ios-wallet/blob/nighthawk-dark/docs/app-features.md), [desktop](https://github.com/nighthawk-apps/nighthawk-desktop/blob/main/docs/app-features.md).
 
-🎨 Customise site in `_config.yml` (no HTML/CSS)
+A release adds one block at the top of the changelog, under `# Changelog`:
 
-📝 Write Privacy Policy as markdown in `privacypolicy.md`
+```markdown
+## **Version 3.3.04 (2026-12-22)**
+- The same facts as the release notes on GitHub, as short bullets.
+```
 
-🕒 Keep a changelog in `_pages/changelog.md`
+Older entries stay as they were.
 
-✅ Site becomes live at GitHub Pages repository URL, e.g. `https://your-username.github.io/your-repo-name/`.
+## Preview
 
-<img src="https://emilbaehr.com/files/jayson1.png" width="440"> <img src="https://emilbaehr.com/files/slor1.png" width="440">
-
-
-
-
-## Quick Start
-
-### Step 1: Fork this repo.
-After forking the repo, your site will be live immediately on your personal Github Pages account, e.g. `https://yourusername.github.io/your-repo-name/`.
-
-*Make sure GitHub Pages is enabled for your repo. It might take some time for the site to propagate entirely.*
-
-
-
-### Step 2: Enter iOS App ID in `_config.yml`
-Enter your iOS app ID in the `ios_app_id` field and commit your changes. Your site will automatically rebuild with your app icon, name, price and link to App Store.
-
-You can go on with customising almost anything in the `_config.yml` file. 
-
-Things you can customise in `_config.yml`:
-- App Name
-- App Icon
-- App Description
-- App Price
-- App Store Link
-- Play Store Link
-- Press Kit Download Link
-- Cover Image
-- Cover Overlay Color
-- Background Color
-- Text Colors
-- iPhone Device Color
-- Your Name / Company Name
-- Link to Website
-- Social Links and Contact Info
-- Feature List (Title, text, icon)
-
-
-
-### Step 3: Add screenshot or video
-
-#### Adding a screenshot
-Upload a `.png` or `.jpg` of your app to the folder `assets/screenshot/`. The name does not matter. Be sure to delete the placeholder `yourscreenshot.png`.
-
-#### Adding video
-Upload your video to the folder `assets/videos/`. To have support for most browsers, you need to upload two files – one for Safari and one for Chrome/Firefox.
-
-Video formats supported by Chrome and Firefox:
-- `.webm`
-- `.ogg`
-
-Video formats supported by Safari:
-- `.mp4`
-- `.mov`
-
-#### Resolutions
-The videos and screenshots must have one of the following resolutions:
-- 828x1792
-- 1125x2436
-- 1242x2688
-
-
-
-### Step 4: Edit (or remove) Privacy Policy and Changelog
-Change the Privacy Policy and Changelog by editing `_pages/privacypolicy.md` and `_pages/changelog.md`. Set `include_in_header:` to `true` or `false` to control top navigation. Delete either file if you do not want that page.
-
-
-
-
-## Feedback
-If you have feedback regarding bugs or improvements, open an issue, @ me on Twitter or write me an email. You can find my contact info on my website.
-
-I'd love to see the sites you create using this little tool.
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
 ## Credits
-- [Jekyll](https://github.com/jekyll/jekyll)
-- [FontAwesome](https://fontawesome.github.io/Font-Awesome/)
 
-## Donations
-[Donations are welcome](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=S8ZZT3JXJPN92&currency_code=USD&source=url)
-
-## Author
-[Emil Baehr](https://emilbaehr.com/)
-
-## License
-[MIT License](LICENSE)
+Based on [Automatic App Landing Page](https://github.com/emilbaehr/automatic-app-landing-page) by Emil Baehr, under the [MIT License](LICENSE).

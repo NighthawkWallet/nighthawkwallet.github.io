@@ -38,19 +38,19 @@ features                                  :
     fontawesome_icon_name                 : user-secret
 
   - title                                 : Nym mixnet
-    description                           : Android and iOS send the wallet, DarkIRC, and the node through Nym. Switch to Tor or a direct connection when you want to.
+    description                           : Android and iOS send wallet, chat and price traffic through Nym, and desktop through Tor. Switch the route in Settings, or block direct connections for good.
     fontawesome_icon_name                 : random
 
   - title                                 : DarkIRC
-    description                           : In-process chat on phone and desktop. Public channels and encrypted direct messages stay on the device.
+    description                           : Chat built into the phone and desktop apps, without a chat server. Public channels are public. Direct messages are encrypted on your device.
     fontawesome_icon_name                 : comments
 
   - title                                 : Nighthawk ID
-    description                           : Coming in the next release. A shareable nhid1 name comes from your 22-word seed and is separate from spend keys. The contact card has no wallet address.
+    description                           : On Android and iOS. A shareable nhid1 name comes from your 22-word seed and is separate from spend keys. The contact card has no wallet address.
     fontawesome_icon_name                 : id-card
 
   - title                                 : Voice and video
-    description                           : Coming in the next release, after the two-phone and iOS simulator checks pass. The call is arranged in an encrypted DarkIRC message. Audio and video stay encrypted on the phones and go through a relay by default, so the other person does not see your IP.
+    description                           : Experimental, on Android and iOS from version 3.3.04. The call is arranged in an encrypted DarkIRC message. Audio and video are encrypted between the phones and go through a relay that you choose, so the other person does not see your IP.
     fontawesome_icon_name                 : phone
 
   - title                                 : Nighthawk Mesh
@@ -62,7 +62,7 @@ features                                  :
     fontawesome_icon_name                 : mobile-alt
 
   - title                                 : Your keys
-    description                           : A 22-word seed, a PIN, and a seed backup. Nighthawk does not hold the funds.
+    description                           : A 22-word seed that only you hold, and a PIN, Face ID or fingerprint on the phone. Nighthawk does not hold the funds.
     fontawesome_icon_name                 : key
 
   - title                                 : An honest sync light
@@ -70,7 +70,7 @@ features                                  :
     fontawesome_icon_name                 : eye
 
   - title                                 : DarkFi money
-    description                           : Confidential DRK transfers today, plus a read-only DAO hub. Multi-asset balances and stablecoin support are coming.
+    description                           : Confidential transfers of DRK and custom tokens, on the DarkFi testnet. Create a token, or start a DAO and fund, propose, vote and pay out.
     fontawesome_icon_name                 : coins
 
   - title                                 : DEX
