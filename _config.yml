@@ -115,6 +115,10 @@ footer_text_color                         : "#8b95a1"
 sass:
   style: :compressed # You might prefer to minify using :compressed
 
+# Jekyll skips dot-folders unless they are listed here
+include:
+  - .well-known
+
 # Exclude these files from your production _site
 exclude:
   - LICENSE
