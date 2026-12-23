@@ -6,6 +6,14 @@ include_in_header: true
 
 # Changelog
 
+## **Desktop 3.3.5 (2026-12-23)**
+- Desktop `3.3.5` only, with Blackhawk `0.4.10`. Android and iOS stay at `3.3.04`. **Update if you use desktop 3.3.4 or older on macOS or Linux.**
+- macOS: actions that ask for a confirmation work again. Before, sending DRK, showing the recovery phrase in Settings, removing a wallet and freezing a token silently did nothing.
+- Linux: the wallet still opens after a restart. If an older version already lost its key, your 22 recovery words open the wallet that is on the computer.
+- "Send everything" works for any mix of coins. It could fail because the network fee was not counted.
+- New DAO screens show how a vote stands, how much time is left and what is waiting for you. Every DAO has its own star sign, so two DAOs with the same name can be told apart.
+- A new token can no longer take the name "DRK" or the name of another token.
+
 ## **Version 3.3.04 (2026-12-22)**
 - Android and iOS `3.3.04` (`30300804`), desktop and Moonshine `3.3.4`. Blackhawk `0.4.9`. lightwalletd `0.3.24`.
 - Calls on Android and iOS are rebuilt on one shared call engine: steadier audio when packets are lost, and video that adapts to your connection. **Both people need this version to call each other**; 3.3.03 and older cannot call it.
