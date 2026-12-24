@@ -6,6 +6,14 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.3.05 (2026-12-24)**
+- Android and iOS `3.3.05` (`30300805`), desktop `3.3.6`, Moonshine `3.3.5`. Blackhawk `0.4.11`. lightwalletd `0.3.25`.
+- If a payment never reached the network, the wallet says so and shows it as failed in history; coins from a stuck send come back after sync.
+- Chat opens on a line that marks where you stopped reading.
+- A restored wallet lists your own payments as sent, not their change as money received.
+- New message, payment and call sounds on Android, iOS and desktop.
+- Moonshine and the core wallet remember broadcasts through a lost answer or a reorg; lightwalletd no longer treats a darkfid broadcast failure as success.
+
 ## **Desktop 3.3.5 (2026-12-23)**
 - Desktop `3.3.5` only, with Blackhawk `0.4.10`. Android and iOS stay at `3.3.04`. **Update if you use desktop 3.3.4 or older on macOS or Linux.**
 - macOS: actions that ask for a confirmation work again. Before, sending DRK, showing the recovery phrase in Settings, removing a wallet and freezing a token silently did nothing.
