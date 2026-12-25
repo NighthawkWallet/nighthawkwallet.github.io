@@ -7,12 +7,12 @@
 	<title class="pageTitle">{{ site.page_title }}</title>
 	<meta name="description" content="{{ site.app_description }}">
 
-	<link rel="shortcut icon" href="{{ site.app_icon | relative_url }}">
-	<link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-	<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-	<link rel="manifest" href="assets/site.webmanifest">
+	<link rel="icon" sizes="16x16 32x32 48x48" href="{{ 'assets/favicon.ico' | relative_url }}">
+	<link rel="icon" type="image/png" sizes="16x16" href="{{ 'assets/favicon-16x16.png' | relative_url }}">
+	<link rel="icon" type="image/png" sizes="32x32" href="{{ 'assets/favicon-32x32.png' | relative_url }}">
+	<link rel="icon" type="image/svg+xml" sizes="any" href="{{ 'assets/favicon.svg' | relative_url }}">
+	<link rel="apple-touch-icon" sizes="180x180" href="{{ 'assets/apple-touch-icon.png' | relative_url }}">
+	<link rel="manifest" href="{{ 'assets/site.webmanifest' | relative_url }}">
 
 	<!-- Smart App Banner -->
 	{% if site.enable_smart_app_banner %}
