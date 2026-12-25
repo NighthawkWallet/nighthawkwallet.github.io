@@ -1,0 +1,46 @@
+# One place for versions and files. After a release, change the version, the sizes and the date.
+# VERSION in a file name is replaced by the version. Check that every link opens before you push.
+checked: 25 December 2026
+
+android:
+  repo: nighthawk-android-wallet
+  version: 3.3.05
+  files:
+    - { file: nighthawk-testnet-VERSION.apk, label: Download the APK, size: 81 MB }
+
+macos:
+  repo: nighthawk-desktop
+  version: 3.3.6
+  files:
+    - { file: Nighthawk_VERSION_universal.dmg, label: Any Mac, size: 92 MB }
+    - { file: Nighthawk_VERSION_aarch64.dmg, label: Apple silicon only, size: 45 MB }
+
+windows:
+  repo: nighthawk-desktop
+  version: 3.3.6
+  files:
+    - { file: Nighthawk_VERSION_x64.exe, label: Installer, size: 27 MB }
+    - { file: Nighthawk_VERSION_windows_x64_portable.zip, label: Portable zip, size: 41 MB }
+
+linux:
+  repo: nighthawk-desktop
+  version: 3.3.6
+  files:
+    - { file: Nighthawk_VERSION_amd64.AppImage, label: AppImage, size: 117 MB }
+    - { file: Nighthawk_VERSION_amd64.deb, label: .deb, size: 47 MB }
+    - { file: Nighthawk-VERSION-1.x86_64.rpm, label: .rpm, size: 47 MB }
+    - { file: Nighthawk_VERSION_linux_x86_64.tar.gz, label: .tar.gz, size: 46 MB }
+
+moonshine:
+  repo: moonshine
+  version: 3.3.4
+  source_version: 3.3.5
+  files:
+    - { file: moonshine-VERSION-linux-x86_64.tar.gz, label: Linux binary, size: 13 MB }
+
+lightwalletd:
+  repo: darkfi-lightwalletd
+  version: 0.3.24
+  source_version: 0.3.25
+  files:
+    - { file: darkfi-lightwalletd-VERSION-linux-x86_64.tar.gz, label: Linux binary, size: 4.5 MB }

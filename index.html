@@ -1,3 +1,148 @@
 ---
 layout: default
 ---
+<div class="sky" data-flight="out">
+	<div class="stars" aria-hidden="true"></div>
+	<div class="city far" aria-hidden="true"></div>
+	<div class="flight" aria-hidden="true"><div class="bob"><i class="trail"></i><i class="plane"></i></div></div>
+	<div class="city mid" aria-hidden="true"></div>
+	<div class="city near" aria-hidden="true"></div>
+	<section class="wrap hero">
+		<h1>Live like it's 2035.</h1>
+		<p class="lead">Private money, private chat and a treasury you can share, in one app. Only you hold the keys.</p>
+		<p class="acts"><a class="btn" href="{{ '/download/' | relative_url }}">Get Nighthawk</a> <a class="btn quiet" href="{{ '/how-it-works/' | relative_url }}">How it works</a></p>
+		<p class="fine"><a href="#testnet">Running on the DarkFi test network</a>, so nothing here is real money yet.</p>
+	</section>
+</div>
+
+<section class="story" aria-labelledby="story">
+	<div class="stars" aria-hidden="true"></div>
+	<div class="wrap story-head">
+		<h2 id="story">Talk, pay and decide together. Nobody else needs to know.</h2>
+	</div>
+	<div class="wrap story-grid">
+		<ol class="steps">
+			<li data-step>
+				<div class="say">
+					<h3>Say it in private</h3>
+					<p>Message a friend, or drop into a public channel. Direct messages are encrypted on your device, and there's no chat server in the middle to ask for them.</p>
+				</div>
+				<div class="phone"><img src="{{ '/assets/screens/chat.webp' | relative_url }}" width="640" height="1436" loading="lazy" alt="Nighthawk's chat on Android, with the channels dev, media, hackers and memes above an empty message box."></div>
+			</li>
+			<li data-step>
+				<div class="say">
+					<h3>Pay like you'd text</h3>
+					<p>Send to a contact, a QR code or an address, and add a note that only they can read. Amounts and addresses stay off the public record.</p>
+				</div>
+				<div class="phone"><img src="{{ '/assets/screens/wallet.webp' | relative_url }}" width="640" height="1436" loading="lazy" alt="The wallet on Android, synced with the DarkFi testnet, with the buttons Request, Receive and Send."></div>
+			</li>
+			<li data-step>
+				<div class="say">
+					<h3>Run things together</h3>
+					<p>Start a DAO for your crew. Put money in one shared pot, propose a payment, vote in private, and pay it out from your phone.</p>
+				</div>
+				<div class="phone"><img src="{{ '/assets/screens/dao.webp' | relative_url }}" width="640" height="1436" loading="lazy" alt="The DAO tab on Android, with the buttons Start a DAO, Import DAO and Create a token."></div>
+			</li>
+			<li data-step>
+				<div class="say">
+					<h3>Cover your tracks</h3>
+					<p>Your phone sends its wallet, chat and price traffic through the Nym mixnet, and your computer uses Tor. Both are on from the start, with nothing to set up.</p>
+				</div>
+				<div class="phone"><img src="{{ '/assets/screens/settings.webp' | relative_url }}" width="640" height="1436" loading="lazy" alt="Settings on Android. The Network row reads: Sync server, call relay, and the Nym or Tor network. Nym by default."></div>
+			</li>
+		</ol>
+		<div class="stage" aria-hidden="true">
+			<div class="phone">
+				<img class="is-active" src="{{ '/assets/screens/chat.webp' | relative_url }}" width="640" height="1436" loading="lazy" alt="">
+				<img src="{{ '/assets/screens/wallet.webp' | relative_url }}" width="640" height="1436" loading="lazy" alt="">
+				<img src="{{ '/assets/screens/dao.webp' | relative_url }}" width="640" height="1436" loading="lazy" alt="">
+				<img src="{{ '/assets/screens/settings.webp' | relative_url }}" width="640" height="1436" loading="lazy" alt="">
+			</div>
+		</div>
+	</div>
+	<p class="wrap fine">Screens from Nighthawk 3.3.03 on Android.</p>
+</section>
+
+<section class="band" aria-labelledby="family">
+	<div class="wrap">
+		<h2 id="family">Pick your Nighthawk</h2>
+		<p class="lead">The same 22 words open the same wallet on your phone, your computer and in your terminal.</p>
+		<div class="family">
+			<a class="card" href="{{ '/phone/' | relative_url }}">
+				<i class="mark wing" aria-hidden="true"></i>
+				<div><h3>Phone</h3><p>Wallet, chat, DAOs and experimental calls, for Android and iPhone.</p><span class="more">See the app</span></div>
+			</a>
+			<a class="card" href="{{ '/desktop/' | relative_url }}">
+				<i class="mark formation" aria-hidden="true"></i>
+				<div><h3>Desktop</h3><p>The same wallet, chat and DAOs with room to breathe, plus mining. For macOS, Windows and Linux.</p><span class="more">See the desktop app</span></div>
+			</a>
+			<a class="card" href="{{ '/moonshine/' | relative_url }}">
+				<i class="mark moon" aria-hidden="true"></i>
+				<div><h3>Moonshine</h3><p>The wallet for your terminal. Send, run a DAO, deploy a contract, or script it all.</p><span class="more">Meet Moonshine</span></div>
+			</a>
+			<a class="card" href="{{ '/lightwalletd/' | relative_url }}">
+				<i class="mark bloom" aria-hidden="true"></i>
+				<div><h3>lightwalletd</h3><p>The server that keeps light wallets in sync and never sees a key. Use ours, or run your own.</p><span class="more">See the server</span></div>
+			</a>
+		</div>
+	</div>
+</section>
+
+<section class="band shaded" aria-labelledby="proven">
+	<div class="wrap">
+		<h2 id="proven">Privacy that's proven, not promised</h2>
+		<ol class="route">
+			<li><i class="ic phone-ic" aria-hidden="true"></i><h3>Your device</h3><p>Your keys stay here. So does the work of finding your payments.</p></li>
+			<li><i class="ic mix" aria-hidden="true"></i><h3>Nym or Tor</h3><p>Your traffic takes a detour, so the server doesn't learn where you are.</p></li>
+			<li><i class="ic server" aria-hidden="true"></i><h3>lightwalletd</h3><p>It hands out blocks and passes on payments. It holds no keys and no balances.</p></li>
+			<li><i class="ic chain" aria-hidden="true"></i><h3>DarkFi</h3><p>The network checks a zero-knowledge proof that a payment is valid, without seeing who paid whom or how much.</p></li>
+		</ol>
+		<div class="honest">
+			<div>
+				<h3>What stays yours</h3>
+				<ul class="ticks">
+					<li>Your 22 words and every key made from them</li>
+					<li>Your balance, and who you pay</li>
+					<li>What you write in direct messages</li>
+					<li>Your habits: no analytics, no crash reports, no account to make</li>
+				</ul>
+			</div>
+			<div>
+				<h3>What others can still see</h3>
+				<ul class="dots">
+					<li>Anything you write in a public channel</li>
+					<li>That a transaction happened, though not whose or how much</li>
+					<li>Your Nighthawk ID, by anyone you give it to</li>
+					<li>Everything, on a phone or computer that's been broken into</li>
+				</ul>
+			</div>
+		</div>
+		<p><a class="more" href="{{ '/how-it-works/' | relative_url }}">How each part works, and where it stops</a></p>
+	</div>
+</section>
+
+<section class="band" id="testnet" aria-labelledby="test">
+	<div class="wrap two">
+		<div>
+			<h2 id="test">Real software, play money</h2>
+			<p>Nighthawk runs on DarkFi's test network. Test DRK has no value, and the network can stall or start over without warning. DarkFi's main network isn't live, so please don't send anyone real money for DRK here.</p>
+			<p>There's no faucet. Mine some with the desktop app, or ask for a little in #nighthawk.</p>
+			<p>Trading isn't here yet either. The DEX tab in the apps is a placeholder.</p>
+		</div>
+		{% include zcash.html %}
+	</div>
+</section>
+
+<section class="band last" aria-labelledby="get">
+	<div class="wrap">
+		<h2 id="get">Get Nighthawk</h2>
+		<ul class="get">
+			<li><a class="btn" href="{{ '/download/#android' | relative_url }}">Android</a></li>
+			<li><a class="btn" href="{{ '/download/#macos' | relative_url }}">macOS</a></li>
+			<li><a class="btn" href="{{ '/download/#windows' | relative_url }}">Windows</a></li>
+			<li><a class="btn" href="{{ '/download/#linux' | relative_url }}">Linux</a></li>
+			<li><a class="btn quiet" href="{{ '/download/#iphone' | relative_url }}">iPhone, in testing</a></li>
+		</ul>
+		<p class="fine">Free, and every line is <a href="{{ site.github_org }}">open to read</a>.</p>
+	</div>
+</section>

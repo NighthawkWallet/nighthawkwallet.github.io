@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<div class="cover">
+	<div class="stars" aria-hidden="true"></div>
+	<div class="wrap cover-in">
+		<div>
+			<h1>{{ page.heading | default: page.title }}</h1>
+			<p class="lead">{{ page.lead }}</p>
+			{%- if page.button %}
+			<p class="acts"><a class="btn" href="{{ page.button_link | relative_url }}">{{ page.button }}</a>{% if page.source %} <a class="btn quiet" href="{{ site.github_org }}/{{ page.source }}">Source code</a>{% endif %}</p>
+			{%- endif %}
+		</div>
+		{%- if page.picture %}
+		<i class="{{ page.picture }} big" aria-hidden="true"></i>
+		{%- endif %}
+	</div>
+</div>
+<div class="wrap prod">
+	{{ content }}
+</div>

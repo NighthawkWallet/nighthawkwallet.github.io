@@ -1,22 +1,11 @@
 ---
-# Front matter comment to ensure Jekyll properly reads file.
+layout: default
 ---
-
-<!DOCTYPE html>
-<html lang="en-us">
-
-{% include head.html %}
-
-<body class="subPageBody">
-    <div class="headerBackground subPageHeaderBackground">
-        <div class="container subPageContainer">
-        {% include header.html %}
-            <article class="page markdown-body">
-                {{ content }}
-            </article>
-        </div>
-        {% include appstoreimages.html %}
-    </div>
-</body>
-
-</html>
+{%- comment %} Changelog and legal pages. Their text is kept as written, so the title is added only where the text has none. {% endcomment -%}
+{%- capture same_heading %}>{{ page.title }}</h2>{% endcapture %}
+<article class="doc wrap">
+	{%- unless content contains '<h1' or content contains same_heading %}
+	<h1>{{ page.title }}</h1>
+	{%- endunless %}
+	{{ content }}
+</article>

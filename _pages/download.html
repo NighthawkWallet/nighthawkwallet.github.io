@@ -1,0 +1,68 @@
+---
+layout: product
+title: Get Nighthawk
+lead: Pick your device. Everything here runs on DarkFi's test network, so the coins have no value.
+description: Download Nighthawk for Android, macOS, Windows and Linux, the Moonshine command-line wallet and the darkfi-lightwalletd server.
+picture: wing
+---
+<section class="plat" id="android">
+	<h2>Android</h2>
+	{% include files.html for="android" %}
+	<p>For Android 8.1 or newer on a 64-bit phone. Open the file, and allow your browser to install it when Android asks.</p>
+	<p>The APK doesn't update itself, so look here or at the <a href="{{ '/changelog/' | relative_url }}">changelog</a> now and then. The new app isn't on F-Droid or Google Play yet. The Nighthawk that F-Droid shows today is <a href="#zcash">the older Zcash wallet</a>.</p>
+</section>
+
+<section class="plat" id="iphone">
+	<h2>iPhone</h2>
+	{% if site.testflight_link %}
+	<ul class="files"><li><a class="btn" href="{{ site.testflight_link }}">Join the test on TestFlight</a></li></ul>
+	{% endif %}
+	<p>The iPhone app is being tested on TestFlight, Apple's app for trying things early. It needs iOS 17 or newer.</p>
+	<p>It isn't on the App Store yet. The Nighthawk you find there is <a href="#zcash">the older Zcash wallet</a>.</p>
+</section>
+
+<section class="plat" id="macos">
+	<h2>macOS</h2>
+	{% include files.html for="macos" %}
+	<p>The app isn't signed with an Apple certificate yet, so macOS stops it the first time. After that, open System Settings, Privacy &amp; Security, and choose to open it anyway. Check the file first, as shown <a href="#check">below</a>.</p>
+</section>
+
+<section class="plat" id="windows">
+	<h2>Windows</h2>
+	{% include files.html for="windows" %}
+	<p>For Windows 10 or newer. The portable zip runs without installing anything.</p>
+</section>
+
+<section class="plat" id="linux">
+	<h2>Linux</h2>
+	{% include files.html for="linux" %}
+	<p>For 64-bit PCs. You need a running keyring, such as GNOME Keyring, KWallet or KeePassXC. It holds the key to your wallet.</p>
+</section>
+
+<section class="plat" id="moonshine">
+	<h2>Moonshine</h2>
+	{% include files.html for="moonshine" %}
+	<p>For 64-bit Linux from Ubuntu 24.04 or Debian 13 on. {% if site.data.downloads.moonshine.source_version %}The newest version, {{ site.data.downloads.moonshine.source_version }}, is out as source code only.{% endif %} <a href="https://github.com/nighthawk-apps/moonshine#prerequisites--build">How to build it</a>.</p>
+</section>
+
+<section class="plat" id="lightwalletd">
+	<h2>lightwalletd</h2>
+	{% include files.html for="lightwalletd" %}
+	<p>For 64-bit Linux from Ubuntu 22.04 or Debian 12 on. You need a DarkFi node beside it. {% if site.data.downloads.lightwalletd.source_version %}The newest version, {{ site.data.downloads.lightwalletd.source_version }}, is out as source code only.{% endif %} <a href="https://github.com/nighthawk-apps/darkfi-lightwalletd#prerequisites--build">How to build it</a>.</p>
+</section>
+
+<section class="plat" id="check">
+	<h2>Check your file</h2>
+	<p>Each version comes with a list of checksums, a kind of fingerprint for every file. Save the list next to your download, open a terminal in that folder, and run:</p>
+<pre><code># macOS
+shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+
+# Linux
+sha256sum -c SHA256SUMS.txt --ignore-missing</code></pre>
+	<p>It should say OK. On Windows, run <code>Get-FileHash</code> with the file's name in PowerShell, and compare the result with the list.</p>
+	<p>This tells you that the file arrived as it was published on GitHub.</p>
+</section>
+
+{% include zcash.html %}
+
+<p class="fine">Links checked on {{ site.data.downloads.checked }}.</p>

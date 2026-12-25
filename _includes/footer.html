@@ -1,62 +1,59 @@
-<footer>
-	<br>
-	<div class="footerIcons">
-
-		{% if site.facebook_username %}
-			<a href="https://facebook.com/{{ site.facebook_username }}">
-				<span class="fa-stack fa-1x">
-					<i class="socialIconBack fas fa-circle fa-stack-2x"></i>
-					<i class="socialIconTop fab fa-facebook fa-stack-1x"></i>
-				</span>
-			</a>
-		{% endif %}
-
-		{% if site.twitter_username %}
-			<a href="https://twitter.com/{{ site.twitter_username }}">
-				<span class="fa-stack fa-1x">
-					<i class="socialIconBack fas fa-circle fa-stack-2x"></i>
-					<i class="socialIconTop fab fa-twitter fa-stack-1x"></i>
-				</span>
-			</a>
-		{% endif %}
-
-		{% if site.instagram_username %}
-			<a href="https://instagram.com/{{ site.instagram_username }}">
-				<span class="fa-stack fa-1x">
-					<i class="socialIconBack fas fa-circle fa-stack-2x"></i>
-					<i class="socialIconTop fab fa-instagram fa-stack-1x"></i>
-				</span>
-			</a>
-		{% endif %}
-
-		{% if site.github_username %}
-			<a href="https://github.com/{{ site.github_username }}">
-				<span class="fa-stack fa-1x">
-					<i class="socialIconBack fas fa-circle fa-stack-2x"></i>
-					<i class="socialIconTop fab fa-github fa-stack-1x"></i>
-				</span>
-			</a>
-		{% endif %}
-
-		{% if site.email_address %}
-			<a href="mailto:{{ site.email_address }}">
-				<span class="fa-stack fa-1x">
-					<i class="socialIconBack fas fa-circle fa-stack-2x"></i>
-					<i class="socialIconTop fas fa-envelope fa-stack-1x"></i>
-				</span>
-			</a>
-		{% endif %}
-
+<footer class="bottom">
+	<div class="landing" data-flight="in" aria-hidden="true">
+		<div class="city far"></div>
+		<div class="flight"><div class="bob"><i class="plane"></i></div></div>
+		<div class="city mid"></div>
+		<div class="city near"></div>
 	</div>
-	<div class="footerLinks">
-		{% for page in site.pages %}
-			<a href="{{ page.url | relative_url }}" target="_self">{{ page.title }}</a>
-		{% endfor %}
-		{% if site.presskit_download_link %}
-			<a href="{{ site.presskit_download_link }}">Press Kit</a>
-		{% endif %}
+	<div class="foot">
+		<div class="wrap">
+			<div class="foot-cols">
+				<div>
+					<h2>Nighthawk</h2>
+					<ul>
+						<li><a href="{{ '/phone/' | relative_url }}">Android and iPhone</a></li>
+						<li><a href="{{ '/desktop/' | relative_url }}">Desktop</a></li>
+						<li><a href="{{ '/moonshine/' | relative_url }}">Moonshine</a></li>
+						<li><a href="{{ '/lightwalletd/' | relative_url }}">lightwalletd</a></li>
+						<li><a href="{{ '/download/' | relative_url }}">Downloads</a></li>
+					</ul>
+				</div>
+				<div>
+					<h2>Read</h2>
+					<ul>
+						<li><a href="{{ '/how-it-works/' | relative_url }}">How it works</a></li>
+						<li><a href="{{ '/changelog/' | relative_url }}">Changelog</a></li>
+						<li><a href="{{ site.github_org }}">Source code</a></li>
+						<li><a href="{{ '/credits/' | relative_url }}">Credits</a></li>
+						<li><a href="{{ site.presskit_link | relative_url }}">Press kit</a></li>
+					</ul>
+				</div>
+				<div>
+					<h2>Fine print</h2>
+					<ul>
+						<li><a href="{{ '/privacypolicy/' | relative_url }}">Privacy policy</a></li>
+						<li><a href="{{ '/termsconditions/' | relative_url }}">Terms and conditions</a></li>
+						<li><a href="{{ '/disclosure/' | relative_url }}">Report a security problem</a></li>
+					</ul>
+				</div>
+				<div>
+					<h2>Say hello</h2>
+					<ul>
+						{%- if site.twitter_username %}
+						<li><a href="https://x.com/{{ site.twitter_username }}">X</a></li>
+						{%- endif %}
+						{%- if site.instagram_username %}
+						<li><a href="https://instagram.com/{{ site.instagram_username }}">Instagram</a></li>
+						{%- endif %}
+						{%- if site.email_address %}
+						<li><a href="mailto:{{ site.email_address }}">Email</a></li>
+						{%- endif %}
+						<li><span>#nighthawk, in the app</span></li>
+					</ul>
+				</div>
+			</div>
+			<p class="fine">This site sets no cookies and loads nothing from anyone else. GitHub hosts it, so GitHub sees your IP address when you visit.</p>
+			<p class="fine">© 2020-2026 <a href="{{ site.organization_link }}">{{ site.organization_name }}</a></p>
+		</div>
 	</div>
-{% if site.your_name %}
-    <p class="footerText">© 2020-2026 {% if site.your_link %}<a href="{{ site.your_link }}">{% endif %}{{ site.your_name }}{% if site.your_link %}</a>{% endif %}</p>
-{% endif %}
 </footer>

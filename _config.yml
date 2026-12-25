@@ -1,134 +1,44 @@
-#page title
-page_title                                : Nighthawk Wallet                          # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+# Site
+title: Nighthawk Wallet
+tagline: Live like it's 2035
+description: >-
+  Nighthawk is a private wallet, chat and shared treasury for DarkFi, on Android,
+  iPhone, macOS, Windows, Linux and in the terminal. Only you hold the keys.
+  It runs on a test network today.
+url: https://nighthawkwallet.com
 
-# App Info
-ios_app_id                                : 1524708337                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
-ios_app_country                           : us                                        # Required outside USA. Enter 2 letter country code as in https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+# Links. Leave one empty and the site stops showing it.
+github_org: https://github.com/nighthawk-apps
+organization_name: Nighthawk Apps
+organization_link: https://nighthawkapps.com/
+email_address: nighthawkwallet@protonmail.com
+twitter_username: NighthawkWallet
+instagram_username: NighthawkWallet
+crowdin_link: https://crowdin.com/project/nighthawk-wallet
+presskit_link: /assets/presskit.zip
 
-appstore_link                             :                                           # Automatically populates if not set and if iOS app ID is set. Otherwise enter manually.
-fdroid_link                               : https://f-droid.org/en/packages/com.nighthawkapps.wallet.android/                                        
-playstore_link                            : 
-presskit_download_link                    : https://www.nighthawkwallet.com/assets/presskit.zip
+# iPhone: paste the public TestFlight link here, and the download page gets a button for it.
+testflight_link:
 
-app_icon                                  : assets/android-chrome-192x192.png         # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
-app_name                                  : Nighthawk Wallet                          # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_price                                 : |-
-  Chat, collaborate, and trade privately. P2P. Encrypted. No data collected.
-  Live like it’s 2035.
-app_description                           : Where privacy is proven, not promised.
+# The older Zcash wallet still has this listing. It is not the app this site describes.
+zcash_appstore_link: https://apps.apple.com/us/app/nighthawk-wallet/id1524708337
 
-enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
-
-# Information About Yourself
-your_name                                 : Nighthawk Apps                     
-your_link                                 : https://nighthawkapps.com/
-your_city                                 :                                 
-email_address                             : nighthawkwallet@protonmail.com
-facebook_username                         :  
-instagram_username                        : NighthawkWallet                                          
-twitter_username                          : NighthawkWallet
-github_username                           : nighthawk-apps
-youtube_username                          :
-
-# Feature List                            Edit, add or remove features to be presented.
-features                                  :
-
-  - title                                 : Private by default
-    description                           : Maintain sovereignty by choosing fully private network, no opt-ins, no public transaction graphs
-    fontawesome_icon_name                 : user-secret
-
-  - title                                 : Nym mixnet
-    description                           : Android and iOS send wallet, chat and price traffic through Nym, and desktop through Tor. Switch the route in Settings, or block direct connections for good.
-    fontawesome_icon_name                 : random
-
-  - title                                 : DarkIRC
-    description                           : Chat built into the phone and desktop apps, without a chat server. Public channels are public. Direct messages are encrypted on your device.
-    fontawesome_icon_name                 : comments
-
-  - title                                 : Nighthawk ID
-    description                           : On Android and iOS. A shareable nhid1 name comes from your 22-word seed and is separate from spend keys. The contact card has no wallet address.
-    fontawesome_icon_name                 : id-card
-
-  - title                                 : Voice and video
-    description                           : Experimental, on Android and iOS from version 3.3.04. The call is arranged in an encrypted DarkIRC message. Audio and video are encrypted between the phones and go through a relay that you choose, so the other person does not see your IP.
-    fontawesome_icon_name                 : phone
-
-  - title                                 : Nighthawk Mesh
-    description                           : Nearby phones pass an encrypted EventGraph hop over Bluetooth. Share-internet stays off.
-    fontawesome_icon_name                 : bluetooth-b
-
-  - title                                 : Phone and desktop
-    description                           : The same wallet core on Android, iOS, and desktop. Request a payment, receive, send DRK or a custom token, and open the DAO hub.
-    fontawesome_icon_name                 : mobile-alt
-
-  - title                                 : Your keys
-    description                           : A 22-word seed that only you hold, and a PIN, Face ID or fingerprint on the phone. Nighthawk does not hold the funds.
-    fontawesome_icon_name                 : key
-
-  - title                                 : An honest sync light
-    description                           : Green only while lightwalletd is current. The wallet says when the served tip has not reached darkfid recently.
-    fontawesome_icon_name                 : eye
-
-  - title                                 : DarkFi money
-    description                           : Confidential transfers of DRK and custom tokens, on the DarkFi testnet. Create a token, or start a DAO and fund, propose, vote and pay out.
-    fontawesome_icon_name                 : coins
-
-  - title                                 : DEX
-    description                           : The DEX tab is in the app. Trading is coming soon.
-    fontawesome_icon_name                 : exchange-alt
-
-# Theme Settings
-topbar_color                              : "#07090d"
-topbar_transparency                       : 0.72
-topbar_title_color                        : "#f4f1ea"
-
-cover_image                               : assets/darkfi18.jpg
-cover_overlay_color                       : "#07090d"
-cover_overlay_transparency                : 0.45
-
-device_color                              : black                                     # Set to: blue, black, yellow, coral or white.
-
-body_background_color                     : "#0c1016"
-
-link_color                                : "#5ce1ff"
-
-app_title_color                           : "#f4f1ea"
-app_price_color                           : "#c5ced6"
-app_description_color                     : "#f4f1ea"
-
-feature_title_color                       : "#f4f1ea"
-feature_text_color                        : "#b7c0c8"
-
-feature_icons_foreground_color            : "#5ce1ff"
-feature_icons_background_color            : "#1a212b"
-
-social_icons_foreground_color             : "#5ce1ff"
-social_icons_background_color             : "#1a212b"
-
-footer_text_color                         : "#8b95a1"
-
-####################################################
-### Jekyll Configuration. No need to touch this. ###
-####################################################
-
-# Set the Sass partials directory, as we're using @imports
-sass:
-  style: :compressed # You might prefer to minify using :compressed
+# Versions and download files are in _data/downloads.yml.
 
 # Jekyll skips dot-folders unless they are listed here
 include:
   - .well-known
 
-# Exclude these files from your production _site
 exclude:
   - LICENSE
   - README.md
   - CNAME
+  - Gemfile
+  - Gemfile.lock
 
 collections:
   pages:
     output: true
     permalink: /:path/
 
-# Markdown rendering
 markdown: kramdown

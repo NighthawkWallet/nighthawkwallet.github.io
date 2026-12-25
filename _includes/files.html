@@ -1,0 +1,9 @@
+{%- comment %} The download links of one entry in _data/downloads.yml: include files.html for="macos" {% endcomment -%}
+{%- assign d = site.data.downloads[include.for] -%}
+{%- assign base = site.github_org | append: '/' | append: d.repo -%}
+<ul class="files">
+	{%- for f in d.files %}
+	<li><a class="btn{% unless forloop.first %} quiet{% endunless %}" href="{{ base }}/releases/download/v{{ d.version }}/{{ f.file | replace: 'VERSION', d.version }}">{{ f.label }} <small>{{ f.size }}</small></a></li>
+	{%- endfor %}
+</ul>
+<p class="fine">Version {{ d.version }} · <a href="{{ base }}/releases/download/v{{ d.version }}/SHA256SUMS.txt">Checksums</a> · <a href="{{ base }}/releases/latest">All files on GitHub</a></p>

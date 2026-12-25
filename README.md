@@ -6,23 +6,42 @@ The website of Nighthawk Wallet. GitHub Pages builds it with [Jekyll](https://je
 
 | Change | File |
 |---|---|
-| App description, features, links, colours | `_config.yml` |
+| Versions, download files and their sizes | `_data/downloads.yml` |
+| The TestFlight link, social links, email | `_config.yml` |
+| Menu | `_data/nav.yml` |
+| Start page | `index.html` |
+| Phone, desktop, Moonshine, lightwalletd, how it works, downloads | `_pages/` |
+| The note about the older Zcash wallet | `_includes/zcash.html` |
 | Release notes | `_pages/changelog.md`, newest first |
 | Privacy policy, terms, disclosure, credits | `_pages/` |
 | Where to report security problems | `.well-known/security.txt` and `_pages/disclosure.md` |
-| Images, icons, press kit | `assets/` |
-| Page structure | `index.html`, `_layouts/`, `_includes/`, `_sass/` |
+| Colors, type and layout | `main.css` |
+| Drawings and textures | `assets/art/` |
+| App screens on the start page | `assets/screens/` |
+| Icons, press kit | `assets/` |
 
-When a feature appears or goes, compare the feature list in `_config.yml` with the apps: [Android](https://github.com/nighthawk-apps/nighthawk-android-wallet/blob/nighthawk-dark/docs/app-features.md), [iOS](https://github.com/nighthawk-apps/nighthawk-ios-wallet/blob/nighthawk-dark/docs/app-features.md), [desktop](https://github.com/nighthawk-apps/nighthawk-desktop/blob/main/docs/app-features.md).
+### After a release
 
-A release adds one block at the top of the changelog, under `# Changelog`:
+1. Add one block at the top of the changelog, under `# Changelog`:
 
-```markdown
-## **Version 3.3.04 (2026-12-22)**
-- The same facts as the release notes on GitHub, as short bullets.
-```
+   ```markdown
+   ## **Version 3.3.04 (2026-12-22)**
+   - The same facts as the release notes on GitHub, as short bullets.
+   ```
 
-Older entries stay as they were.
+   Older entries stay as they were.
+
+2. Change the version, sizes and date in `_data/downloads.yml`, and open every link once. When Moonshine or darkfi-lightwalletd has a newer version without a binary, put it in `source_version`. Otherwise take that line out.
+3. When a feature appears or goes, compare the pages with the apps: [Android](https://github.com/nighthawk-apps/nighthawk-android-wallet/blob/nighthawk-dark/docs/app-features.md), [iOS](https://github.com/nighthawk-apps/nighthawk-ios-wallet/blob/nighthawk-dark/docs/app-features.md), [desktop](https://github.com/nighthawk-apps/nighthawk-desktop/blob/main/docs/app-features.md).
+
+When the iPhone app has a public TestFlight link, paste it after `testflight_link:` in `_config.yml`. The iPhone part of the download page then shows a button.
+
+## How the look works
+
+- **Two themes.** Dark is chalk on a blackboard, light is pencil on paper. The page follows the system, and the switch in the header overrides it. All colors and drawings are variables at the top of `main.css`. The light list stands there twice, once for the system setting and once for the switch, so change both.
+- **Drawings.** Every drawing has a `-chalk` and a `-pencil` file. The ones that end in `-s` are smaller, for phones.
+- **The flight.** `assets/flight.js` only measures how far the page has scrolled and sets `--p` and `--y`. `main.css` turns those into movement. With reduced motion or without JavaScript, the scene stands still and every step shows its own picture.
+- **Nothing from other sites.** No trackers, no outside fonts or scripts. The Content-Security-Policy line in `_includes/head.html` enforces that, so a new outside file won't load until it's allowed there.
 
 ## Preview
 
@@ -33,4 +52,4 @@ bundle exec jekyll serve
 
 ## Credits
 
-Based on [Automatic App Landing Page](https://github.com/emilbaehr/automatic-app-landing-page) by Emil Baehr, under the [MIT License](LICENSE).
+The first version was based on [Automatic App Landing Page](https://github.com/emilbaehr/automatic-app-landing-page) by Emil Baehr, under the [MIT License](LICENSE). The headings are set in [Outfit](https://github.com/Outfitio/Outfit-Fonts), under the [SIL Open Font License](assets/fonts/OFL.txt).

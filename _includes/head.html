@@ -1,11 +1,23 @@
 <head>
 	<meta charset="utf-8">
-	<meta http-equiv="x-ua-compatible" content="ie=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<base target="_blank">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	{%- comment %} The page may load its own files and nothing else: no trackers, no fonts or scripts from other sites. {% endcomment %}
+	<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+	<meta name="referrer" content="no-referrer">
 
-	<title class="pageTitle">{{ site.page_title }}</title>
-	<meta name="description" content="{{ site.app_description }}">
+	{%- if page.url == '/' %}{% assign head_title = site.title | append: ' · ' | append: site.tagline %}{% else %}{% assign head_title = page.title | append: ' · ' | append: site.title %}{% endif %}
+	{%- assign head_description = page.description | default: site.description | strip %}
+	<title>{{ head_title | escape }}</title>
+	<meta name="description" content="{{ head_description | escape }}">
+	<link rel="canonical" href="{{ page.url | absolute_url }}">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="{{ head_title | escape }}">
+	<meta property="og:description" content="{{ head_description | escape }}">
+	<meta property="og:url" content="{{ page.url | absolute_url }}">
+	<meta property="og:image" content="{{ '/assets/art/share.png' | absolute_url }}">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#08090d">
+	<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f1ea">
 
 	<link rel="icon" sizes="16x16 32x32 48x48" href="{{ 'assets/favicon.ico' | relative_url }}">
 	<link rel="icon" type="image/png" sizes="16x16" href="{{ 'assets/favicon-16x16.png' | relative_url }}">
@@ -14,11 +26,8 @@
 	<link rel="apple-touch-icon" sizes="180x180" href="{{ 'assets/apple-touch-icon.png' | relative_url }}">
 	<link rel="manifest" href="{{ 'assets/site.webmanifest' | relative_url }}">
 
-	<!-- Smart App Banner -->
-	{% if site.enable_smart_app_banner %}
-		<meta name="apple-itunes-app" content="app-id={{ site.ios_app_id }}">
-	{% endif %}
-
-	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+	<link rel="preload" href="{{ '/assets/fonts/outfit.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+	<script src="{{ '/assets/theme.js' | relative_url }}"></script>
 	<link rel="stylesheet" href="{{ '/main.css' | relative_url }}">
+	<script src="{{ '/assets/flight.js' | relative_url }}" defer></script>
 </head>
