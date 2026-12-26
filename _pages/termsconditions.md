@@ -1,37 +1,81 @@
 ---
 layout: page
 title: Terms & Conditions
+description: What Nighthawk is, what you are responsible for, and the rules for our public test server.
 include_in_header: false
 ---
 
-# Terms & Conditions
+**Last updated: 26 December 2026**
 
-By downloading or using the app, these terms will automatically apply to you – you should make sure therefore that you read them carefully before using the app. 
+These terms cover Nighthawk for Android, iPhone and iPad, Nighthawk Desktop, Moonshine, our public test server and this website. They are made by Nighthawk Apps ("we"). By using them, you accept these terms.
 
-Nighthawk Apps is committed to ensuring that the app is as useful and efficient as possible, and as secure and private as possible, which is an evolving endeavour.
+## Free and open source
 
-The Play Store & App Store processes personal data that you have provided. It's your responsibility to keep your phone and access to the app secure. We therefore recommend that you do not jailbreak or root your phone, which is the process of removing software restrictions and limitations imposed by the official operating system of your device. It could make your phone vulnerable to malware/viruses/malicious programs, compromise your phone's security features and it could mean that the Nighthawk Wallet app won't work properly or at all.
+Each app comes with an open-source license, and that license decides what you may do with the code:
 
-For now, the app does use third-party services (Google Play Services / Apple App Store) that declare their own Terms and Conditions.
+| Software | License |
+|---|---|
+| Nighthawk for Android, iPhone and iPad | MIT |
+| Blackhawk, the shared core | MIT |
+| Nighthawk Desktop | AGPL-3.0 |
+| Moonshine | AGPL-3.0 |
+| darkfi-lightwalletd, the server | AGPL-3.0 |
 
-## Terms and Conditions of third party service providers used by this app
+Nothing on this page takes away a right that a license gives you. If they disagree about the code, the license wins.
 
-- [Google Play Services](https://www.google.com/mobile/android/market-tos.html)
+## It runs on a test network
 
-You should be aware that there are certain things that Nighthawk Apps will not take responsibility for. Certain functions of the app will require the app to have an active internet connection. The connection can be Wi-Fi, or provided by your mobile network provider, but Nighthawk Apps cannot take responsibility for the app not working at full functionality if you don't have access to Wi-Fi, and you don't have any of your data allowance left.
+Nighthawk works with DarkFi's **test network**. Test coins have no value. The network can stall, lose its history or start over, and your test coins can disappear with it. Please don't buy or sell them.
 
-If you're using the app outside of an area with Wi-Fi, you should remember that your terms of the agreement with your mobile network provider will still apply. As a result, you may be charged by your mobile provider for the cost of data for the duration of the connection while accessing the app, or other third party charges. In using the app, you're accepting responsibility for any such charges, including roaming data charges if you use the app outside of your home territory (i.e. region or country) without turning off data roaming. If you are not the bill payer for the device on which you're using the app, please be aware that we assume that you have received permission from the bill payer for using the app.
+DarkFi's main network isn't live. We plan to support it once it is, and once we have tested the wallet with it. We can't promise a date. We'll say so here and in the app before Nighthawk handles coins of real value.
 
-Along the same lines, Nighthawk Apps cannot take responsibility for the way you use the app, i.e., you need to make sure that your device stays charged – if it runs out of battery and you can't turn it on to avail the Service, Nighthawk Apps cannot accept responsibility.
+## You hold the keys
 
-With respect to Nighthawk Apps's responsibility for your use of the app, when you're using the app, it's important to bear in mind that although we endeavour to ensure that it is updated and correct at all times, we do rely on third parties to provide information to us so that we can make it available to you. Nighthawk Apps accepts no liability for any loss, direct or indirect, you experience as a result of relying wholly on this functionality of the app.
+- Your 22 words are the only way back into your wallet. Write them down and show them to nobody.
+- We don't have them. If you lose them, neither we nor anyone else can restore your wallet.
+- A payment can't be taken back once it's sent. Check the address and the amount first.
+- Keep your device up to date and locked. Someone who controls it can see and spend what you can. The desktop app opens without a PIN.
 
-At some point, we may wish to update the app. The app is currently available on Android & iOS – the requirements for both systems(and for any additional systems we decide to extend the availability of the app to) may change, and you'll need to download the updates if you want to keep using the app. Nighthawk Apps does not promise that it will always update the app so that it is relevant to you and/or works with the Android & iOS version that you have installed on your device. However, you promise to always accept updates to the application when offered to you, We may also wish to stop providing the app, and may terminate use of it at any time without giving notice of termination to you. Unless we tell you otherwise, upon any termination, (a) the rights and licenses granted to you in these terms will end; (b) you must stop using the app, and (if needed) delete it from your device.
+## What Nighthawk isn't
 
-## Changes to these Terms and Conditions
+Nighthawk is a wallet with built-in chat. It isn't a bank, a broker or an exchange. We don't hold coins for you, we don't sell any, and nothing we publish is financial, legal or tax advice. The DEX tab is a placeholder, and there's nothing to trade on.
 
-The Google Play Store and Play Services may update their Terms and Conditions from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Terms and Conditions on this page. These terms and conditions are effective as of 2020-06-16.
+Some parts are experiments: calls, the nearby mesh and UnifOMR. Don't rely on them when it matters.
 
-## Contact Us
+## Chat
 
-If you have any questions or suggestions about our Terms and Conditions, do not hesitate to contact us at [NighthawkApps.com](https://nighthawkapps.com/).
+Chat runs on DarkIRC, a public network without an owner. You're responsible for what you write, and others are for what they write. We don't moderate the network, and we can't remove messages from it.
+
+## Our public server
+
+`testnet.lightwalletd.com` is a free trial for the test network. It can be slow, restart, change or end without notice. Please don't overload it, attack it or try to get around its limits. We may block connections that do. You can always [run your own](/lightwalletd/).
+
+## Your part
+
+Use Nighthawk only in ways the law allows where you live. That includes laws on cryptography, coins and taxes.
+
+You may lawfully look for weaknesses in the code or in your own server. If you find one, [tell us in private](/disclosure/).
+
+## Other companies
+
+Apple, Google, F-Droid and GitHub have terms of their own for the apps you get from them. If you install Nighthawk from Apple, [Apple's standard license](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies too. We aren't responsible for services that others run, such as Nym, Tor, DarkIRC, price services or a call relay.
+
+## No warranty
+
+Nighthawk is young software, and it may have bugs. We provide it "as is", without a warranty of any kind. As far as the law allows, we aren't liable for losses that come from using it or from not being able to use it, such as lost coins, lost data or a missed payment.
+
+Some rights can't be limited by terms like these, such as your rights as a consumer. They stay as they are.
+
+## The earlier Zcash app
+
+We have ended support for Nighthawk for Zcash, and it can no longer send ZEC. To reach your ZEC, copy your seed words from the app and import them into another Zcash wallet. The new Nighthawk can't open a Zcash wallet.
+
+## Changes
+
+We may change these terms when the apps change. The date at the top shows the last update, and [all earlier versions](https://github.com/NighthawkWallet/nighthawkwallet.github.io/commits/master/_pages/termsconditions.md) stay public. We may also stop offering an app or our server. The code stays available under its license.
+
+What we do with data is in the [privacy policy](/privacypolicy/).
+
+## Contact
+
+Nighthawk Apps, [{{ site.email_address }}](mailto:{{ site.email_address }})

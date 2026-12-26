@@ -1,69 +1,95 @@
 ---
 layout: page
 title: Privacy Policy
+description: What Nighthawk keeps on your device, what our public server and this website can see, and who else is involved.
 include_in_header: false
 ---
 
-**Last updated**  
-July 25 2021
+**Last updated: 26 December 2026**
 
-Privacy Policy
+Nighthawk has no accounts, no ads, no analytics and no trackers. We don't sell data. We never receive your keys or your balance, and we can't read your private messages.
 
-Nighthawk Apps publishes the Nighthawk Wallet app as a Free app. This Service is provided by Nighthawk Apps at no cost and is intended for use as is.
+This policy covers Nighthawk for Android, iPhone and iPad, Nighthawk Desktop, Moonshine, our public test server and this website. They are made by Nighthawk Apps ("we"). The code is open, so you can [check what we say here](https://github.com/nighthawk-apps).
 
-This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
+## What stays on your device
 
-If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
+- **Your wallet:** the 22 recovery words, your keys, your payments and your balance.
+- **Your chats:** contacts, private messages and messages waiting to be sent.
+- **Your settings:** your PIN or passphrase, your theme, and the server and network you chose.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Nighthawk unless otherwise defined in this Privacy Policy.
+The words and keys are stored encrypted. We have no copy, so we can't recover them, and we can't hand them to anyone.
 
-## Information Collection and Use
+To remove them from a phone, open Settings, Advanced and choose **Delete Wallet** on Android or **Nuke wallet** on iPhone, before you delete the app. Write down your 22 words first.
 
-For a better experience, while using our Service, we may require you to provide us with certain personally identifiable information, including but not limited to default App Store / Play Store info only. The information that we request will be retained by us and used as described in this privacy policy.
+## What our public server sees
 
-The app does use third party services that may collect information used to identify you:
+The apps use our server for the DarkFi test network, `testnet.lightwalletd.com`, until you choose another. It sees:
 
-- Android: [Google Play Services](https://policies.google.com/privacy)
+- which stretch of blocks your wallet asks for,
+- the encrypted payments it passes on to the network,
+- the IP address the connection comes from.
 
-## Log Data
+With Nym or Tor on, that address belongs to the Nym or Tor network and not to you. The phone apps start with Nym. The desktop app and Moonshine start with Tor. If you choose a direct connection, the server sees your own IP address.
 
-We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products App Store/Play Store) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
+What the server keeps:
 
-## Cookies
+- **Payments it passed on:** which IP address sent them, in memory for up to 24 hours. This prevents abuse.
+- **Connections that break off:** an error log with the time, the IP address, its country and the kind of request. We use it only to find faults. Entries have no fixed deletion date yet.
+- **UnifOMR, if you turn on this experiment:** the key that looks for your payments, in memory for up to 24 hours. A public entry stays on the server so that others can pay you this way.
 
-Cookies are files with a small amount of data that are commonly used as pseudonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+Cloudflare carries the traffic between you and our server, so it can see the same things. [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/) covers what it does with them.
 
-This Service does not use these “cookies” explicitly. However, the app may use third party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse these cookies, you may not be able to use some portions of this Service.
+You can also run [a server of your own](/lightwalletd/) and enter it in the settings.
 
-## Service Providers
+## What others can see
 
-We may employ third-party companies and individuals due to the following reasons:
+- **The DarkFi network** receives your payments. They hide the sender, the recipient and the amount.
+- **Chat** runs on DarkIRC, a public network that we don't control. Everyone can read public channels, and anyone may keep what's written there. Private messages are encrypted for the person you write to, but others can see that an encrypted message exists. We can't delete messages from the network.
+- **Nym and Tor** carry your traffic. They're run by many independent operators.
+- **Prices in your own currency** are off until you pick one, and exist only on the phone. The app then asks CoinGecko for the price of DRK, through the network you chose. [CoinGecko's privacy policy](https://www.coingecko.com/en/privacy) applies.
+- **Calls** go through a relay that you enter yourself. It sees both IP addresses and the size and timing of the traffic, but not what's said or shown. If you allow direct calls, the other person sees your IP address.
+- **The block explorer** opens in your browser, outside Nym and Tor. That site sees your IP address and which payment you look at.
 
-- To facilitate our Service;
-- To provide the Service on our behalf;
-- To perform Service-related services; or
-- To assist us in analyzing how our Service is used.
+## What the apps may ask for
 
-We want to inform users of this Service that these third parties have access to your Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+Each permission belongs to a feature, and you can say no.
 
-## Security
+- **Camera:** to scan QR codes and for video calls.
+- **Microphone:** for calls.
+- **Bluetooth and nearby devices:** for the nearby mesh, which is off until you start it.
+- **Notifications:** for messages, calls and sync, while the app is running.
+- **Fingerprint or face:** to unlock. Your phone does the check, and the app only learns whether it worked.
 
-We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
+## Where you get the apps
 
-## Links to Other Sites
+Apple, Google, F-Droid and GitHub have their own privacy policies and may tell us how often an app was downloaded. If you test the iPhone app through TestFlight, Apple also gives us crash reports, how often you use the app and any feedback you send. If we invited you by email, that comes with your name and address.
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+## This website
 
-## Children's Privacy
+This site uses no cookies and loads nothing from other companies. If you switch between light and dark, your browser remembers that on your device.
 
-These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.
+GitHub hosts the site and logs visitors' IP addresses for security, as [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) explains. We don't get those logs.
 
-## Changes to This Privacy Policy
+## When you write to us
 
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
+If you send us an email or open an issue on GitHub, we see what you send and use it to answer you. Issues on GitHub are public, so never put your 22 words or a payment you want to keep private there. We will never ask for your words.
 
-This policy is effective as of 2021-07-25
+## Your rights
 
-## Contact Us
+You can ask what we have about you, and ask us to correct or delete it. For the server log, tell us the IP address and roughly when you connected, because we have nothing else to find you by.
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at [Nighthawk Apps](https://nighthawkapps.com/).
+## Children
+
+Nighthawk isn't made for children under 13, and we don't knowingly collect anything about them.
+
+## The earlier Zcash app
+
+Nighthawk for Zcash is no longer supported. The policy it was published with, from 2021, is kept [on GitHub](https://github.com/NighthawkWallet/nighthawkwallet.github.io/blob/5fcd0157dbca77c99e77e7ff051a7da9c880504f/_pages/privacypolicy.md).
+
+## Changes
+
+Nighthawk runs on a test network today. We plan to support DarkFi's main network once it's live and we have tested the wallet with it, and we'll update this page before we do. The date at the top changes with every update, and [all earlier versions](https://github.com/NighthawkWallet/nighthawkwallet.github.io/commits/master/_pages/privacypolicy.md) stay public.
+
+## Contact
+
+Nighthawk Apps, [{{ site.email_address }}](mailto:{{ site.email_address }})
