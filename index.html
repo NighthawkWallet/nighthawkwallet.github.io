@@ -121,7 +121,36 @@ layout: default
 	</div>
 </section>
 
-<section class="band" id="testnet" aria-labelledby="test">
+<section class="band" id="blackhawk" aria-labelledby="agents">
+	<div class="wrap">
+		<div class="bring">
+			<i class="big agent" role="img" aria-label="Drawing: a small robot asks, Did my DRK arrive? It holds a cable to a box named blackhawk with a key inside, and the box is wired to a server."></i>
+			<div>
+				<h2 id="agents">Bring your own AI agent</h2>
+				<p class="lead">Blackhawk is the wallet core inside the Nighthawk apps. It can also put an AI agent straight on the DarkFi network.</p>
+				<ul class="ticks">
+					<li>It's one program on your computer. You don't need a DarkFi node or an account.</li>
+					<li>It speaks MCP, so it works with Claude, Cursor and other agents that do.</li>
+					<li>It can look up blocks and payments right away. Give it a wallet of its own, and it can check a balance or follow a DAO vote.</li>
+					<li>It can't pay unless you allow it, and you set the most it may send at a time.</li>
+				</ul>
+			</div>
+		</div>
+		<div class="setup">
+			<h3>Build it, then introduce it to your agent</h3>
+<pre tabindex="0"><code>git clone --recursive https://github.com/nighthawk-apps/blackhawk
+cd blackhawk
+cargo build --release -p blackhawk-mcp
+
+claude mcp add darkfi -- "$PWD/target/release/blackhawk-mcp" --network testnet --tls-pin &lt;pin&gt;</code></pre>
+			<p>You need Rust for the first part. The guide has the server's current pin, which proves that your agent talks to the right one, and the setup for other agents.</p>
+			<p class="acts"><a class="btn" href="{{ site.github_org }}/blackhawk/blob/main/crates/blackhawk-mcp/README.md">Read the setup guide</a> <a class="btn quiet" href="{{ site.github_org }}/blackhawk/blob/main/docs/agent-transact.md">Use it from Rust</a></p>
+			<p class="fine">The keys stay on your computer. But whatever your agent reads, such as a balance, also goes to the company that runs its AI model. So give it a wallet of its own, never yours.</p>
+		</div>
+	</div>
+</section>
+
+<section class="band shaded" id="testnet" aria-labelledby="test">
 	<div class="wrap two">
 		<div>
 			<h2 id="test">Real software, play money</h2>

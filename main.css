@@ -22,7 +22,7 @@
   --wing: url("/assets/art/mark-wing-chalk.webp"); --formation: url("/assets/art/mark-formation-chalk.webp"); --bloom: url("/assets/art/mark-bloom-chalk.webp");
   --moon: url("/assets/art/i-moon-chalk.webp"); --phone: url("/assets/art/i-phone-chalk.webp"); --mix: url("/assets/art/i-mix-chalk.webp");
   --server: url("/assets/art/i-server-chalk.webp"); --chain: url("/assets/art/i-chain-chalk.webp"); --key: url("/assets/art/i-key-chalk.webp");
-  --sign: url("/assets/art/i-sign-chalk.webp"); --desk: url("/assets/art/i-desktop-chalk.webp");
+  --sign: url("/assets/art/i-sign-chalk.webp"); --desk: url("/assets/art/i-desktop-chalk.webp"); --agent: url("/assets/art/agent-chalk.webp");
   --frame: url("/assets/art/frame-chalk.webp"); --rule: url("/assets/art/rule-chalk.webp");
 }
 
@@ -43,7 +43,7 @@
     --wing: url("/assets/art/mark-wing-pencil.webp"); --formation: url("/assets/art/mark-formation-pencil.webp"); --bloom: url("/assets/art/mark-bloom-pencil.webp");
     --moon: url("/assets/art/i-moon-pencil.webp"); --phone: url("/assets/art/i-phone-pencil.webp"); --mix: url("/assets/art/i-mix-pencil.webp");
     --server: url("/assets/art/i-server-pencil.webp"); --chain: url("/assets/art/i-chain-pencil.webp"); --key: url("/assets/art/i-key-pencil.webp");
-    --sign: url("/assets/art/i-sign-pencil.webp"); --desk: url("/assets/art/i-desktop-pencil.webp");
+    --sign: url("/assets/art/i-sign-pencil.webp"); --desk: url("/assets/art/i-desktop-pencil.webp"); --agent: url("/assets/art/agent-pencil.webp");
     --frame: url("/assets/art/frame-pencil.webp"); --rule: url("/assets/art/rule-pencil.webp");
   }
 }
@@ -62,7 +62,7 @@
   --wing: url("/assets/art/mark-wing-pencil.webp"); --formation: url("/assets/art/mark-formation-pencil.webp"); --bloom: url("/assets/art/mark-bloom-pencil.webp");
   --moon: url("/assets/art/i-moon-pencil.webp"); --phone: url("/assets/art/i-phone-pencil.webp"); --mix: url("/assets/art/i-mix-pencil.webp");
   --server: url("/assets/art/i-server-pencil.webp"); --chain: url("/assets/art/i-chain-pencil.webp"); --key: url("/assets/art/i-key-pencil.webp");
-  --sign: url("/assets/art/i-sign-pencil.webp"); --desk: url("/assets/art/i-desktop-pencil.webp");
+  --sign: url("/assets/art/i-sign-pencil.webp"); --desk: url("/assets/art/i-desktop-pencil.webp"); --agent: url("/assets/art/agent-pencil.webp");
   --frame: url("/assets/art/frame-pencil.webp"); --rule: url("/assets/art/rule-pencil.webp");
 }
 
@@ -107,7 +107,7 @@ i { font-style: normal; }
 .wing { background-image: var(--wing); } .formation { background-image: var(--formation); } .bloom { background-image: var(--bloom); }
 .moon { background-image: var(--moon); } .phone-ic { background-image: var(--phone); } .mix { background-image: var(--mix); }
 .server { background-image: var(--server); } .chain { background-image: var(--chain); } .key { background-image: var(--key); }
-.sign { background-image: var(--sign); } .desk { background-image: var(--desk); }
+.sign { background-image: var(--sign); } .desk { background-image: var(--desk); } .agent { background-image: var(--agent); }
 .stars {
   position: absolute; inset: 0; background: var(--sky) 0 0 / 40rem; opacity: var(--sky-op); pointer-events: none;
   /* fainter behind the words */
@@ -285,6 +285,16 @@ i { font-style: normal; }
 .note p { margin-top: 0.8rem; }
 .get { list-style: none; margin: 1.8rem 0 1.4rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.8rem; }
 .get .btn { min-width: 9rem; }
+/* Blackhawk and the agent */
+.bring { display: grid; gap: 2rem; align-items: center; }
+.bring > *, .setup > * { min-width: 0; }
+.bring .agent { width: min(100%, 34rem); aspect-ratio: 820 / 640; }
+.setup { margin-top: 2.6rem; }
+.setup h3 + pre { margin-top: 0.8rem; }
+.setup p { max-width: 46rem; }
+.setup .acts, .setup .fine { margin-top: 1.6rem; }
+@media (min-width: 54rem) { .bring { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+
 .last { padding-bottom: clamp(3rem, 6vw, 5rem); }
 
 /* Footer: the plane comes in over the same street */
