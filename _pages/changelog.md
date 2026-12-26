@@ -6,6 +6,15 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.4.00 (2026-12-26)**
+- Android and iOS `3.4.00` (`30400800`), desktop `3.4.0`, Moonshine `3.4.0`. Blackhawk `0.4.12`. lightwalletd `0.3.26`.
+- Android and iOS reject dot-thousands inputs in comma-decimal locales so `1.000` is never read as `1`, and Android payment links reject 9th decimal places instead of truncating.
+- iOS guards verified contacts against unsigned key replacement, clears queued outbox messages on key rotation, and displays UTC timestamps in the transaction list.
+- Desktop hardens DM key rotation (clearing stale ML-KEM keys, requiring strictly greater epoch, rejecting conflicting NHID), rejects leading-zero grouped thousands (`01,000`), and pins CI to the release Blackhawk commit.
+- Moonshine reserves broadcast inputs before sending, stops lower served tips from releasing active holds, and dates exact-spend/burn transactions on confirmation.
+- Blackhawk preserves the earliest UnifOMR rewind height across multiple `rescan_from()` calls, writes circuit cache markers atomically, and updates `blackhawk-mcp` docs with localnet and Claude Haiku agent learnings.
+- lightwalletd guards `SendTransaction` clue/metadata writes against non-original peers before storage and fails loudly if rollback cannot unload the old service.
+
 ## **Version 3.3.05 (2026-12-24)**
 - Android and iOS `3.3.05` (`30300805`), desktop `3.3.6`, Moonshine `3.3.5`. Blackhawk `0.4.11`. lightwalletd `0.3.25`.
 - If a payment never reached the network, the wallet says so and shows it as failed in history; coins from a stuck send come back after sync.
