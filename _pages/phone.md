@@ -24,8 +24,8 @@ It's built in, and there's no phone number or email to hand over. Join a public 
 Start a shared treasury, propose a payment, vote and pay out. Each DAO gets its own star sign, so you never mix up two with the same name.
 </div>
 <div markdown="1">
-### Your own name
-A Nighthawk ID is a name you can hand out. It comes from your 22 words, and it shows neither your address nor your balance. Whoever has it can recognize you, so share it with care.
+### Nighthawk ID
+A name you can hand out. It comes from your 22 words, and it shows neither your address nor your balance. You can also use it for encrypted peer-to-peer (P2P) voice and video calls. Whoever has it can recognize you, so share it with care.
 </div>
 </div>
 
