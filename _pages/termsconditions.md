@@ -68,7 +68,7 @@ Some rights can't be limited by terms like these, such as your rights as a consu
 
 ## The earlier Zcash app
 
-We have ended support for Nighthawk for Zcash, and it can no longer send ZEC. To reach your ZEC, copy your seed words from the app and import them into another Zcash wallet. The new Nighthawk can't open a Zcash wallet.
+We have ended support for Nighthawk for Zcash, and it can no longer send ZEC.
 
 ## Changes
 
