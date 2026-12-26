@@ -13,12 +13,12 @@ The website of Nighthawk Wallet. GitHub Pages builds it with [Jekyll](https://je
 | Phone, desktop, Moonshine, lightwalletd, how it works, downloads | `_pages/` |
 | The note about the older Zcash wallet | `_includes/zcash.html` |
 | Release notes | `_pages/changelog.md`, newest first |
-| Privacy policy, terms, disclosure, credits | `_pages/` |
+| Privacy policy, terms, disclosure | `_pages/` |
 | Where to report security problems | `.well-known/security.txt` and `_pages/disclosure.md` |
 | Colors, type and layout | `main.css` |
 | Drawings and textures | `assets/art/` |
 | App screens on the start page | `assets/screens/` |
-| Icons, press kit | `assets/` |
+| Icons, press kit | `assets/`. The versions in the press kit are in its `About Nighthawk.txt` |
 
 ### After a release
 
