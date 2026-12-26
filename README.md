@@ -40,6 +40,7 @@ When the iPhone app has a public TestFlight link, paste it after `testflight_lin
 
 - **Two themes.** Dark is chalk on a blackboard, light is pencil on paper. The page follows the system, and the switch in the header overrides it. All colors and drawings are variables at the top of `main.css`. The light list stands there twice, once for the system setting and once for the switch, so change both.
 - **Drawings.** Every drawing has a `-chalk` and a `-pencil` file. The ones that end in `-s` are smaller, for phones.
+- **Both sets at hand.** `assets/theme.js` loads the other theme's drawings once a page has been open for 15 seconds, or when someone reaches for the switch. So none is missing when the theme changes later without a connection. A new element with a drawing goes in the list of selectors there. Paths to drawings in `main.css` start with `/`, because older Safari versions look for relative ones in the wrong folder.
 - **The flight.** `assets/flight.js` only measures how far the page has scrolled and sets `--p` and `--y`. `main.css` turns those into movement. With reduced motion or without JavaScript, the scene stands still and every step shows its own picture.
 - **Nothing from other sites.** No trackers, no outside fonts or scripts. The Content-Security-Policy line in `_includes/head.html` enforces that, so a new outside file won't load until it's allowed there.
 

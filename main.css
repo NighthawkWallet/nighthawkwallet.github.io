@@ -2,7 +2,7 @@
    Drawings are in assets/art, one file per theme: -chalk for dark, -pencil for light. */
 
 @font-face {
-  font-family: Outfit; src: url("assets/fonts/outfit.woff2") format("woff2");
+  font-family: Outfit; src: url("/assets/fonts/outfit.woff2") format("woff2");
   font-weight: 100 900; font-display: swap;
 }
 
@@ -12,18 +12,18 @@
   --bg: #08090d; --ground: #0a0b0f; --raise: #11141b;
   --ink: #edeff2; --mute: #b4bcc7; --edge: #38414e;
   --cy: #5ce1ff; --cy2: #46c1df; --mg: #ff6ad5; --gr: #5cff9d; --am: #ffb84d; --on: #041018; --drop: rgb(0 0 0 / 0.5);
-  --paper-ink: #fff; --paper: url("assets/art/board-sheet.webp"); --paper-size: 100% 100%; --paper-op: 0.06;
-  --shade-ink: #fff; --shade: url("assets/art/chalk-hatch.webp"); --shade-op: 0.028; --shade-2: 0.036;
-  --fill: url("assets/art/chalk-fill.webp");
-  --sky: url("assets/art/sky-chalk.webp"); --sky-op: 1; --stars-op: 0.8;
-  --far: url("assets/art/far-chalk.webp"); --mid: url("assets/art/mid-chalk.webp"); --near: url("assets/art/near-chalk.webp");
-  --far-s: url("assets/art/far-chalk-s.webp"); --mid-s: url("assets/art/mid-chalk-s.webp"); --near-s: url("assets/art/near-chalk-s.webp");
-  --trail: url("assets/art/trail-chalk.webp"); --plane: url("assets/art/plane-chalk.webp"); --plane-s: url("assets/art/plane-chalk-s.webp");
-  --wing: url("assets/art/mark-wing-chalk.webp"); --formation: url("assets/art/mark-formation-chalk.webp"); --bloom: url("assets/art/mark-bloom-chalk.webp");
-  --moon: url("assets/art/i-moon-chalk.webp"); --phone: url("assets/art/i-phone-chalk.webp"); --mix: url("assets/art/i-mix-chalk.webp");
-  --server: url("assets/art/i-server-chalk.webp"); --chain: url("assets/art/i-chain-chalk.webp"); --key: url("assets/art/i-key-chalk.webp");
-  --sign: url("assets/art/i-sign-chalk.webp"); --desk: url("assets/art/i-desktop-chalk.webp");
-  --frame: url("assets/art/frame-chalk.webp"); --rule: url("assets/art/rule-chalk.webp");
+  --paper-ink: #fff; --paper: url("/assets/art/board-sheet.webp"); --paper-size: 100% 100%; --paper-op: 0.06;
+  --shade-ink: #fff; --shade: url("/assets/art/chalk-hatch.webp"); --shade-op: 0.028; --shade-2: 0.036;
+  --fill: url("/assets/art/chalk-fill.webp");
+  --sky: url("/assets/art/sky-chalk.webp"); --sky-op: 1; --stars-op: 0.8;
+  --far: url("/assets/art/far-chalk.webp"); --mid: url("/assets/art/mid-chalk.webp"); --near: url("/assets/art/near-chalk.webp");
+  --far-s: url("/assets/art/far-chalk-s.webp"); --mid-s: url("/assets/art/mid-chalk-s.webp"); --near-s: url("/assets/art/near-chalk-s.webp");
+  --trail: url("/assets/art/trail-chalk.webp"); --plane: url("/assets/art/plane-chalk.webp"); --plane-s: url("/assets/art/plane-chalk-s.webp");
+  --wing: url("/assets/art/mark-wing-chalk.webp"); --formation: url("/assets/art/mark-formation-chalk.webp"); --bloom: url("/assets/art/mark-bloom-chalk.webp");
+  --moon: url("/assets/art/i-moon-chalk.webp"); --phone: url("/assets/art/i-phone-chalk.webp"); --mix: url("/assets/art/i-mix-chalk.webp");
+  --server: url("/assets/art/i-server-chalk.webp"); --chain: url("/assets/art/i-chain-chalk.webp"); --key: url("/assets/art/i-key-chalk.webp");
+  --sign: url("/assets/art/i-sign-chalk.webp"); --desk: url("/assets/art/i-desktop-chalk.webp");
+  --frame: url("/assets/art/frame-chalk.webp"); --rule: url("/assets/art/rule-chalk.webp");
 }
 
 /* Light. The same list twice: once for a system in light mode, once for the switch. Change both. */
@@ -33,18 +33,18 @@
     --bg: #f4f1ea; --ground: #f0ece2; --raise: #faf8f2;
     --ink: #20252c; --mute: #4c545e; --edge: #a9a79e;
     --cy: #00667f; --cy2: #0c718c; --mg: #a8107a; --gr: #0b6e3d; --am: #8a5000; --on: #fff; --drop: rgb(58 47 28 / 0.22);
-    --paper-ink: #3a2f1c; --paper: url("assets/art/paper.webp"); --paper-size: 192px; --paper-op: 0.06;
-    --shade-ink: #20252c; --shade: url("assets/art/pencil-hatch.webp"); --shade-op: 0.035; --shade-2: 0.077;
-    --fill: url("assets/art/pencil-fill.webp");
-    --sky: url("assets/art/sky-pencil.webp"); --sky-op: 0.26; --stars-op: 0;
-    --far: url("assets/art/far-pencil.webp"); --mid: url("assets/art/mid-pencil.webp"); --near: url("assets/art/near-pencil.webp");
-    --far-s: url("assets/art/far-pencil-s.webp"); --mid-s: url("assets/art/mid-pencil-s.webp"); --near-s: url("assets/art/near-pencil-s.webp");
-    --trail: url("assets/art/trail-pencil.webp"); --plane: url("assets/art/plane-pencil.webp"); --plane-s: url("assets/art/plane-pencil-s.webp");
-    --wing: url("assets/art/mark-wing-pencil.webp"); --formation: url("assets/art/mark-formation-pencil.webp"); --bloom: url("assets/art/mark-bloom-pencil.webp");
-    --moon: url("assets/art/i-moon-pencil.webp"); --phone: url("assets/art/i-phone-pencil.webp"); --mix: url("assets/art/i-mix-pencil.webp");
-    --server: url("assets/art/i-server-pencil.webp"); --chain: url("assets/art/i-chain-pencil.webp"); --key: url("assets/art/i-key-pencil.webp");
-    --sign: url("assets/art/i-sign-pencil.webp"); --desk: url("assets/art/i-desktop-pencil.webp");
-    --frame: url("assets/art/frame-pencil.webp"); --rule: url("assets/art/rule-pencil.webp");
+    --paper-ink: #3a2f1c; --paper: url("/assets/art/paper.webp"); --paper-size: 192px; --paper-op: 0.06;
+    --shade-ink: #20252c; --shade: url("/assets/art/pencil-hatch.webp"); --shade-op: 0.035; --shade-2: 0.077;
+    --fill: url("/assets/art/pencil-fill.webp");
+    --sky: url("/assets/art/sky-pencil.webp"); --sky-op: 0.26; --stars-op: 0;
+    --far: url("/assets/art/far-pencil.webp"); --mid: url("/assets/art/mid-pencil.webp"); --near: url("/assets/art/near-pencil.webp");
+    --far-s: url("/assets/art/far-pencil-s.webp"); --mid-s: url("/assets/art/mid-pencil-s.webp"); --near-s: url("/assets/art/near-pencil-s.webp");
+    --trail: url("/assets/art/trail-pencil.webp"); --plane: url("/assets/art/plane-pencil.webp"); --plane-s: url("/assets/art/plane-pencil-s.webp");
+    --wing: url("/assets/art/mark-wing-pencil.webp"); --formation: url("/assets/art/mark-formation-pencil.webp"); --bloom: url("/assets/art/mark-bloom-pencil.webp");
+    --moon: url("/assets/art/i-moon-pencil.webp"); --phone: url("/assets/art/i-phone-pencil.webp"); --mix: url("/assets/art/i-mix-pencil.webp");
+    --server: url("/assets/art/i-server-pencil.webp"); --chain: url("/assets/art/i-chain-pencil.webp"); --key: url("/assets/art/i-key-pencil.webp");
+    --sign: url("/assets/art/i-sign-pencil.webp"); --desk: url("/assets/art/i-desktop-pencil.webp");
+    --frame: url("/assets/art/frame-pencil.webp"); --rule: url("/assets/art/rule-pencil.webp");
   }
 }
 :root[data-theme="light"] {
@@ -52,18 +52,18 @@
   --bg: #f4f1ea; --ground: #f0ece2; --raise: #faf8f2;
   --ink: #20252c; --mute: #4c545e; --edge: #a9a79e;
   --cy: #00667f; --cy2: #0c718c; --mg: #a8107a; --gr: #0b6e3d; --am: #8a5000; --on: #fff; --drop: rgb(58 47 28 / 0.22);
-  --paper-ink: #3a2f1c; --paper: url("assets/art/paper.webp"); --paper-size: 192px; --paper-op: 0.06;
-  --shade-ink: #20252c; --shade: url("assets/art/pencil-hatch.webp"); --shade-op: 0.035; --shade-2: 0.077;
-  --fill: url("assets/art/pencil-fill.webp");
-  --sky: url("assets/art/sky-pencil.webp"); --sky-op: 0.26; --stars-op: 0;
-  --far: url("assets/art/far-pencil.webp"); --mid: url("assets/art/mid-pencil.webp"); --near: url("assets/art/near-pencil.webp");
-  --far-s: url("assets/art/far-pencil-s.webp"); --mid-s: url("assets/art/mid-pencil-s.webp"); --near-s: url("assets/art/near-pencil-s.webp");
-  --trail: url("assets/art/trail-pencil.webp"); --plane: url("assets/art/plane-pencil.webp"); --plane-s: url("assets/art/plane-pencil-s.webp");
-  --wing: url("assets/art/mark-wing-pencil.webp"); --formation: url("assets/art/mark-formation-pencil.webp"); --bloom: url("assets/art/mark-bloom-pencil.webp");
-  --moon: url("assets/art/i-moon-pencil.webp"); --phone: url("assets/art/i-phone-pencil.webp"); --mix: url("assets/art/i-mix-pencil.webp");
-  --server: url("assets/art/i-server-pencil.webp"); --chain: url("assets/art/i-chain-pencil.webp"); --key: url("assets/art/i-key-pencil.webp");
-  --sign: url("assets/art/i-sign-pencil.webp"); --desk: url("assets/art/i-desktop-pencil.webp");
-  --frame: url("assets/art/frame-pencil.webp"); --rule: url("assets/art/rule-pencil.webp");
+  --paper-ink: #3a2f1c; --paper: url("/assets/art/paper.webp"); --paper-size: 192px; --paper-op: 0.06;
+  --shade-ink: #20252c; --shade: url("/assets/art/pencil-hatch.webp"); --shade-op: 0.035; --shade-2: 0.077;
+  --fill: url("/assets/art/pencil-fill.webp");
+  --sky: url("/assets/art/sky-pencil.webp"); --sky-op: 0.26; --stars-op: 0;
+  --far: url("/assets/art/far-pencil.webp"); --mid: url("/assets/art/mid-pencil.webp"); --near: url("/assets/art/near-pencil.webp");
+  --far-s: url("/assets/art/far-pencil-s.webp"); --mid-s: url("/assets/art/mid-pencil-s.webp"); --near-s: url("/assets/art/near-pencil-s.webp");
+  --trail: url("/assets/art/trail-pencil.webp"); --plane: url("/assets/art/plane-pencil.webp"); --plane-s: url("/assets/art/plane-pencil-s.webp");
+  --wing: url("/assets/art/mark-wing-pencil.webp"); --formation: url("/assets/art/mark-formation-pencil.webp"); --bloom: url("/assets/art/mark-bloom-pencil.webp");
+  --moon: url("/assets/art/i-moon-pencil.webp"); --phone: url("/assets/art/i-phone-pencil.webp"); --mix: url("/assets/art/i-mix-pencil.webp");
+  --server: url("/assets/art/i-server-pencil.webp"); --chain: url("/assets/art/i-chain-pencil.webp"); --key: url("/assets/art/i-key-pencil.webp");
+  --sign: url("/assets/art/i-sign-pencil.webp"); --desk: url("/assets/art/i-desktop-pencil.webp");
+  --frame: url("/assets/art/frame-pencil.webp"); --rule: url("/assets/art/rule-pencil.webp");
 }
 
 :root {
@@ -254,7 +254,7 @@ i { font-style: normal; }
 .shaded > .wrap { position: relative; }
 
 .family { display: grid; gap: 1.2rem; margin-top: 2.5rem; }
-.family .card { display: flex; gap: 1.3rem; align-items: center; color: var(--ink); text-decoration: none; }
+.family .card { display: flex; gap: clamp(0.9rem, 4vw, 1.3rem); align-items: center; color: var(--ink); text-decoration: none; }
 .family .mark { width: clamp(5.5rem, 13vw, 9.5rem); aspect-ratio: 1; transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .family .card:hover .mark { transform: rotate(-6deg) scale(1.05); }
 .family h3 { font-size: 1.6rem; }
