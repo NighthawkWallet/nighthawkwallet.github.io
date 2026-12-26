@@ -34,8 +34,9 @@ With Nym or Tor on, that address belongs to the Nym or Tor network and not to yo
 What the server keeps:
 
 - **Payments it passed on:** which IP address sent them, in memory for up to 24 hours. This prevents abuse.
-- **Connections that break off:** an error log with the time, the IP address, its country and the kind of request. We use it only to find faults. Entries have no fixed deletion date yet.
 - **UnifOMR, if you turn on this experiment:** the key that looks for your payments, in memory for up to 24 hours. A public entry stays on the server so that others can pay you this way.
+
+Since 26 December 2026 the server keeps no log of visitors or of connections that break off. An older error log from before that day still exists. It has the time, the IP address, its country and the kind of request, and no fixed deletion date yet.
 
 Cloudflare carries the traffic between you and our server, so it can see the same things. [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/) covers what it does with them.
 
@@ -76,7 +77,7 @@ If you send us an email or open an issue on GitHub, we see what you send and use
 
 ## Your rights
 
-You can ask what we have about you, and ask us to correct or delete it. For the server log, tell us the IP address and roughly when you connected, because we have nothing else to find you by.
+You can ask what we have about you, and ask us to correct or delete it. For the older error log, tell us the IP address and roughly when you connected, because we have nothing else to find you by.
 
 ## Children
 
