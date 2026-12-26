@@ -27,40 +27,56 @@ layout: default
 					<h3>Say it in private</h3>
 					<p>Message a friend, or drop into a public channel. Direct messages are encrypted on your device, and there's no chat server in the middle to ask for them.</p>
 				</div>
-				<div class="phone"><img src="{{ '/assets/screens/chat.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="Direct messages in Nighthawk's chat on iPhone, with two paper planes above the button New DM."></div>
+				<div class="phone"><span class="shot"><img class="on-dark" src="{{ '/assets/screens/chat-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="A private chat on iPhone. Mika asks for 12.5 DRK for dinner in a payment request with a Pay button, and Robin pays it."><img class="on-light" src="{{ '/assets/screens/chat-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="A private chat on iPhone. Mika asks for 12.5 DRK for dinner in a payment request with a Pay button, and Robin pays it."></span></div>
 			</li>
 			<li data-step>
 				<div class="say">
 					<h3>Pay like you'd text</h3>
 					<p>Send to a contact, a QR code or an address, and add a note that only they can read. Amounts and addresses stay off the public record.</p>
 				</div>
-				<div class="phone"><img src="{{ '/assets/screens/wallet.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="The wallet on iPhone. The balance is hidden until you swipe, above the buttons Request, Receive and Send."></div>
+				<div class="phone"><span class="shot"><img class="on-dark" src="{{ '/assets/screens/wallet-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="The wallet on iPhone with a balance of 128.5 DRK, the buttons Request, Receive and Send, and two recent payments."><img class="on-light" src="{{ '/assets/screens/wallet-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="The wallet on iPhone with a balance of 128.5 DRK, the buttons Request, Receive and Send, and two recent payments."></span></div>
 			</li>
 			<li data-step>
 				<div class="say">
 					<h3>Run things together</h3>
 					<p>Start a DAO for your crew. Put money in one shared pot, propose a payment, vote in private, and pay it out from your phone.</p>
 				</div>
-				<div class="phone"><img src="{{ '/assets/screens/dao.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="The DAO tab on iPhone, with the buttons Start a DAO, Import DAO and Create a token."></div>
+				<div class="phone"><span class="shot"><img class="on-dark" src="{{ '/assets/screens/dao-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="A DAO called Lake crew on iPhone. Its treasury holds 860 DRK, members are voting on a payment of 120 DRK, and an earlier one is paid."><img class="on-light" src="{{ '/assets/screens/dao-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="A DAO called Lake crew on iPhone. Its treasury holds 860 DRK, members are voting on a payment of 120 DRK, and an earlier one is paid."></span></div>
 			</li>
 			<li data-step>
 				<div class="say">
 					<h3>Cover your tracks</h3>
 					<p>Your phone sends its wallet, chat and price traffic through the Nym mixnet, and your computer uses Tor. Both are on from the start, with nothing to set up.</p>
 				</div>
-				<div class="phone"><img src="{{ '/assets/screens/settings.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="Settings on iPhone. The Network row reads: Sync server, call relay, and the Nym or Tor network. Nym by default."></div>
+				<div class="phone"><span class="shot"><img class="on-dark" src="{{ '/assets/screens/network-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="The network settings on iPhone. Nym mixnet is chosen and connected, with Tor and Direct below it."><img class="on-light" src="{{ '/assets/screens/network-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="The network settings on iPhone. Nym mixnet is chosen and connected, with Tor and Direct below it."></span></div>
+			</li>
+			<li data-step>
+				<div class="say">
+					<h3>No signal? Stay close</h3>
+					<p>Switch on the nearby mesh in the settings, and Nighthawk phones around you pass chat along over Bluetooth when the network is slow or gone. It's still experimental.</p>
+				</div>
+				<div class="phone"><span class="shot"><img class="on-dark" src="{{ '/assets/screens/mesh-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="The advanced settings on iPhone with Nearby mesh switched on. It says: Relay DarkIRC with nearby Nighthawk phones over Bluetooth."><img class="on-light" src="{{ '/assets/screens/mesh-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="The advanced settings on iPhone with Nearby mesh switched on. It says: Relay DarkIRC with nearby Nighthawk phones over Bluetooth."></span></div>
+			</li>
+			<li data-step>
+				<div class="say">
+					<h3>Hand it to a friend</h3>
+					<p>On Android, Share Nighthawk sends the app itself to the phone next to you over Bluetooth. They don't need an app store or the internet.</p>
+				</div>
+				<div class="phone"><span class="shot"><img class="on-dark" src="{{ '/assets/screens/share-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="Share Nighthawk on Android. It offers to send the installed app, version 3.4.00, to another phone with the buttons Send via Bluetooth and Share another way."><img class="on-light" src="{{ '/assets/screens/share-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="Share Nighthawk on Android. It offers to send the installed app, version 3.4.00, to another phone with the buttons Send via Bluetooth and Share another way."></span></div>
 			</li>
 		</ol>
 		<div class="stage" aria-hidden="true">
 			<div class="phone">
-				<img class="is-active" src="{{ '/assets/screens/chat.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="">
-				<img src="{{ '/assets/screens/wallet.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="">
-				<img src="{{ '/assets/screens/dao.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="">
-				<img src="{{ '/assets/screens/settings.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt="">
+				<span class="shot is-active"><img class="on-dark" src="{{ '/assets/screens/chat-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""><img class="on-light" src="{{ '/assets/screens/chat-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""></span>
+				<span class="shot"><img class="on-dark" src="{{ '/assets/screens/wallet-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""><img class="on-light" src="{{ '/assets/screens/wallet-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""></span>
+				<span class="shot"><img class="on-dark" src="{{ '/assets/screens/dao-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""><img class="on-light" src="{{ '/assets/screens/dao-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""></span>
+				<span class="shot"><img class="on-dark" src="{{ '/assets/screens/network-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""><img class="on-light" src="{{ '/assets/screens/network-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""></span>
+				<span class="shot"><img class="on-dark" src="{{ '/assets/screens/mesh-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""><img class="on-light" src="{{ '/assets/screens/mesh-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""></span>
+				<span class="shot"><img class="on-dark" src="{{ '/assets/screens/share-chalk.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""><img class="on-light" src="{{ '/assets/screens/share-pencil.webp' | relative_url }}" width="660" height="1434" loading="lazy" alt=""></span>
 			</div>
 		</div>
 	</div>
-	<p class="wrap fine">Screens from Nighthawk on iPhone.</p>
+	<p class="wrap fine">Screens from Nighthawk on iPhone, and on Android for the last one. The people and the amounts are made up.</p>
 </section>
 
 <section class="band" aria-labelledby="family">

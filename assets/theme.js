@@ -35,23 +35,26 @@
     addEventListener("online", keep);
   });
 
-  // Each theme has its own drawings, and the browser asks for them only when they're needed. If the theme
-  // changes on a page that has been open for a while, as when a laptop wakes up in the morning, the
-  // connection may not be back yet and every drawing would be missing. So keep both sets: once the page
-  // has been open for a moment, or as soon as someone reaches for the switch. Textures are left out,
-  // because nothing is missing without them.
+  // Each theme has its own drawings and app screens, and the browser asks for them only when they're
+  // needed. If the theme changes on a page that has been open for a while, as when a laptop wakes up in
+  // the morning, the connection may not be back yet and every drawing would be missing. So keep both
+  // sets: once the page has been open for a moment, or as soon as someone reaches for the switch.
+  // Textures are left out, because nothing is missing without them.
   const kept = new Map();
+  function load(file) {
+    if (kept.has(file)) return;
+    const image = new Image();
+    image.onerror = () => kept.delete(file); // no connection: the next call tries again
+    image.src = file;
+    kept.set(file, image);
+  }
   function keep() {
+    for (const { src } of document.querySelectorAll(".steps .shot img")) load(src);
     for (const el of document.querySelectorAll(".stars, .city, .plane, .trail, .mark, .ic, .big, .card, .honest, .prod > h2, .plat, .doc h2")) {
       const { backgroundImage, borderImageSource } = getComputedStyle(el);
       for (const [, name, ink, rest] of `${backgroundImage} ${borderImageSource}`.matchAll(/url\("([^"]+)-(chalk|pencil)([^"]*)"\)/g)) {
-        for (const file of [`${name}-${ink}${rest}`, `${name}-${ink === "chalk" ? "pencil" : "chalk"}${rest}`]) {
-          if (kept.has(file)) continue;
-          const image = new Image();
-          image.onerror = () => kept.delete(file); // no connection: the next call tries again
-          image.src = file;
-          kept.set(file, image);
-        }
+        load(`${name}-${ink}${rest}`);
+        load(`${name}-${ink === "chalk" ? "pencil" : "chalk"}${rest}`);
       }
     }
   }

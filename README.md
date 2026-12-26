@@ -17,7 +17,7 @@ The website of Nighthawk Wallet. GitHub Pages builds it with [Jekyll](https://je
 | Where to report security problems | `.well-known/security.txt` and `_pages/disclosure.md` |
 | Colors, type and layout | `main.css` |
 | Drawings and textures | `assets/art/` |
-| App screens on the start page | `assets/screens/` |
+| App screens on the start page | `assets/screens/`, each as `-chalk` (Cyberpunk theme) and `-pencil` (Paper theme) |
 | Icons, press kit | `assets/`. The versions in the press kit are in its `About Nighthawk.txt` |
 
 ### After a release

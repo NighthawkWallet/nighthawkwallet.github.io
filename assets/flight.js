@@ -9,7 +9,7 @@
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const scenes = [...document.querySelectorAll("[data-flight]")];
   const steps = [...document.querySelectorAll("[data-step]")];
-  const screens = [...document.querySelectorAll(".stage img")];
+  const screens = [...document.querySelectorAll(".stage .shot")];
   const clamp = (n) => Math.min(1, Math.max(0, n));
   let queued = false;
 

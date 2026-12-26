@@ -8,7 +8,7 @@
 
 /* Dark */
 :root {
-  color-scheme: dark;
+  color-scheme: dark; --on-dark: block; --on-light: none;
   --bg: #08090d; --ground: #0a0b0f; --raise: #11141b;
   --ink: #edeff2; --mute: #b4bcc7; --edge: #38414e;
   --cy: #5ce1ff; --cy2: #46c1df; --mg: #ff6ad5; --gr: #5cff9d; --am: #ffb84d; --on: #041018; --drop: rgb(0 0 0 / 0.5);
@@ -29,7 +29,7 @@
 /* Light. The same list twice: once for a system in light mode, once for the switch. Change both. */
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    color-scheme: light;
+    color-scheme: light; --on-dark: none; --on-light: block;
     --bg: #f4f1ea; --ground: #f0ece2; --raise: #faf8f2;
     --ink: #20252c; --mute: #4c545e; --edge: #a9a79e;
     --cy: #00667f; --cy2: #0c718c; --mg: #a8107a; --gr: #0b6e3d; --am: #8a5000; --on: #fff; --drop: rgb(58 47 28 / 0.22);
@@ -48,7 +48,7 @@
   }
 }
 :root[data-theme="light"] {
-  color-scheme: light;
+  color-scheme: light; --on-dark: none; --on-light: block;
   --bg: #f4f1ea; --ground: #f0ece2; --raise: #faf8f2;
   --ink: #20252c; --mute: #4c545e; --edge: #a9a79e;
   --cy: #00667f; --cy2: #0c718c; --mg: #a8107a; --gr: #0b6e3d; --am: #8a5000; --on: #fff; --drop: rgb(58 47 28 / 0.22);
@@ -218,7 +218,11 @@ i { font-style: normal; }
   position: relative; justify-self: center; width: min(100%, 18.5rem, 42vh); min-width: 13.5rem; padding: 0.5rem; border-radius: 2.4rem;
   background: #05060a; box-shadow: 0 0 0 1.5px var(--edge), 0 1.2rem 2.6rem var(--drop);
 }
-.phone img { display: block; width: 100%; border-radius: 1.95rem; }
+.shot { display: block; }
+.phone img { width: 100%; border-radius: 1.95rem; }
+/* Each screen comes in chalk and in pencil. The browser doesn't load the hidden one; theme.js does that later. */
+.phone .on-dark { display: var(--on-dark); }
+.phone .on-light { display: var(--on-light); }
 .story { position: relative; overflow: clip; padding-block: clamp(4rem, 9vw, 7rem) 4rem; background: var(--ground); }
 .story > .wrap { position: relative; }
 .story .stars { opacity: var(--stars-op); }
@@ -239,9 +243,9 @@ i { font-style: normal; }
   .moving .steps .phone { position: absolute; width: 1px; min-width: 0; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
   .moving .stage { display: block; }
   .moving .stage .phone { position: sticky; top: max(1.5rem, calc(50vh - min(21rem, 47vh))); margin-inline: auto; }
-  .stage img { transition: opacity 0.5s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
-  .stage img:not(:first-child) { position: absolute; inset: 0.5rem; width: calc(100% - 1rem); }
-  .stage img:not(.is-active) { opacity: 0; transform: translateY(1.5rem); }
+  .stage .shot { transition: opacity 0.5s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .stage .shot:not(:first-child) { position: absolute; inset: 0.5rem; width: calc(100% - 1rem); }
+  .stage .shot:not(.is-active) { opacity: 0; transform: translateY(1.5rem); }
 }
 
 /* Sections */
