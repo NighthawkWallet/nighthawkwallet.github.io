@@ -20,8 +20,6 @@ presskit_link: /assets/presskit.zip
 # iPhone: paste the public TestFlight link here, and the download page gets a button for it.
 testflight_link:
 
-# The older Zcash wallet still has this listing. It is not the app this site describes.
-
 # Versions and download files are in _data/downloads.yml.
 
 # Jekyll skips dot-folders unless they are listed here
