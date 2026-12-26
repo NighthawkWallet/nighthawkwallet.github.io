@@ -48,7 +48,7 @@ A Nighthawk ID is a name you can hand out. It comes from your 22 words, and it s
 | | Android | iPhone |
 |---|---|---|
 | Works on | Android 8.1 or newer, 64-bit | iOS 17 or newer |
-| Where it is | An APK on GitHub | Testing on TestFlight |
+| Where it is | An APK on GitHub | [Testing on TestFlight]({{ site.testflight_link }}) |
 | In the background | Syncs about once a day | Stops when you close the app, so messages wait until you open it |
 
 </div>

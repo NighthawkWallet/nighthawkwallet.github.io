@@ -34,7 +34,7 @@ The website of Nighthawk Wallet. GitHub Pages builds it with [Jekyll](https://je
 2. Change the version, sizes and date in `_data/downloads.yml`, and open every link once. When Moonshine or darkfi-lightwalletd has a newer version without a binary, put it in `source_version`. Otherwise take that line out.
 3. When a feature appears or goes, compare the pages with the apps: [Android](https://github.com/nighthawk-apps/nighthawk-android-wallet/blob/nighthawk-dark/docs/app-features.md), [iOS](https://github.com/nighthawk-apps/nighthawk-ios-wallet/blob/nighthawk-dark/docs/app-features.md), [desktop](https://github.com/nighthawk-apps/nighthawk-desktop/blob/main/docs/app-features.md).
 
-When the iPhone app has a public TestFlight link, paste it after `testflight_link:` in `_config.yml`. The iPhone part of the download page then shows a button.
+The public TestFlight link is `testflight_link:` in `_config.yml`. The start page and the download page use it.
 
 ## How the look works
 

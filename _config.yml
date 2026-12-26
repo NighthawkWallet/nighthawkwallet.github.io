@@ -17,8 +17,8 @@ instagram_username: NighthawkWallet
 crowdin_link: https://crowdin.com/project/nighthawk-wallet
 presskit_link: /assets/presskit.zip
 
-# iPhone: paste the public TestFlight link here, and the download page gets a button for it.
-testflight_link:
+# iPhone: the public TestFlight link. The start page and the download page have a button for it.
+testflight_link: https://testflight.apple.com/join/bWwKQdIV
 
 # Versions and download files are in _data/downloads.yml.
 
