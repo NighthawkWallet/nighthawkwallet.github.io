@@ -33,6 +33,8 @@ Nobody can tell your wallet "this payment is for you", because nobody else knows
 
 The sync light is green only while the server is keeping up with the network. If the server falls behind, the wallet says so.
 
+That server is called lightwalletd. [See what it does, or run your own](/lightwalletd/)
+
 ## Writing to someone
 
 Chat runs on DarkIRC, a network with no central server. Every message goes to every peer, so what protects a private message is its encryption.

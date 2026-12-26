@@ -1,5 +1,4 @@
 - { title: Phone, url: /phone/ }
 - { title: Desktop, url: /desktop/ }
 - { title: Moonshine, url: /moonshine/ }
-- { title: lightwalletd, url: /lightwalletd/ }
 - { title: How it works, url: /how-it-works/ }
