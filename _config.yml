@@ -21,7 +21,6 @@ presskit_link: /assets/presskit.zip
 testflight_link:
 
 # The older Zcash wallet still has this listing. It is not the app this site describes.
-zcash_appstore_link: https://apps.apple.com/us/app/nighthawk-wallet/id1524708337
 
 # Versions and download files are in _data/downloads.yml.
 
