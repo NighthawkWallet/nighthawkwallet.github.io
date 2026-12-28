@@ -22,10 +22,10 @@ Tokens you create and votes in a DAO are shielded the same way.
 
 Before anything leaves your device, it goes through one of two networks that hide where you are:
 
-- **Nym**, on the phone. It passes your traffic through five stops and mixes in fake traffic, so that timing gives less away.
-- **Tor**, on the desktop and in Moonshine.
+- **Nym**. It passes your traffic through five stops and mixes in fake traffic, so that timing gives less away.
+- **Tor**. Moonshine uses only this one, and you can turn it off there.
 
-You can switch between them in the apps. You can also turn direct connections off, and then nothing goes out without that cover.
+Nym is the default on the phone, Tor on the desktop, and you can switch between them in both. You can also turn direct connections off there, and then nothing goes out without that cover.
 
 ## Finding what's yours
 
