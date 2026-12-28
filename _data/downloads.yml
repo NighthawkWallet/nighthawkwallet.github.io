@@ -4,9 +4,9 @@ checked: 29 December 2026
 
 android:
   repo: nighthawk-android-wallet
-  version: 3.4.00
+  version: 3.4.01
   files:
-    - { file: nighthawk-testnet-VERSION.apk, label: Download the APK, size: 143 MB }
+    - { file: nighthawk-testnet-VERSION.apk, label: Download the APK, size: 72 MB }
 
 macos:
   repo: nighthawk-desktop
@@ -33,14 +33,12 @@ linux:
 
 moonshine:
   repo: moonshine
-  version: 3.3.4
-  source_version: 3.4.1
+  version: 3.4.1
   files:
     - { file: moonshine-VERSION-linux-x86_64.tar.gz, label: Linux binary, size: 13 MB }
 
 lightwalletd:
   repo: darkfi-lightwalletd
-  version: 0.3.24
-  source_version: 0.3.27
+  version: 0.3.27
   files:
-    - { file: darkfi-lightwalletd-VERSION-linux-x86_64.tar.gz, label: Linux binary, size: 4.5 MB }
+    - { file: darkfi-lightwalletd-VERSION-linux-x86_64.tar.gz, label: Linux binary, size: 4.4 MB }

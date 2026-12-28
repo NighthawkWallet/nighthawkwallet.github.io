@@ -50,7 +50,7 @@ Deploy your own WASM contract to DarkFi, and lock it when it's done.
 
 ## Good to know
 
-- There's a ready-made file for 64-bit Linux, such as Ubuntu 24.04 or Debian 13. On a Mac, or for the newest version, you build it yourself.
+- There's a ready-made file for 64-bit Linux, such as Ubuntu 24.04 or Debian 13. On a Mac you build it yourself.
 - Your change from a payment is ready to spend after the next sync.
 - It runs on DarkFi's test network, where coins have no value.
 

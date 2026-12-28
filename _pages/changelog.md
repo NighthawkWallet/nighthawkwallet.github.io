@@ -7,13 +7,17 @@ include_in_header: true
 # Changelog
 
 ## **Version 3.4.01 (2026-12-29)**
-- iOS `3.4.01` (`30400801`) and desktop `3.4.1`. Android stays `3.4.00`. Moonshine `3.4.1`. Blackhawk `0.4.13`. lightwalletd `0.3.27`.
+- Android and iOS `3.4.01` (`30400801`), desktop `3.4.1`, Moonshine `3.4.1`. Blackhawk `0.4.13`. lightwalletd `0.3.27`.
+- **Android: update if you have `3.4.00`.** Its first sync started over every 20 seconds until it was connected, so a long sync never ended.
+- The new APK installs over `3.4.00` and over the versions from `3.01.22` to `3.3.05`, and your wallet stays. Only on Android 8.1, `3.4.00` cannot be updated: write down your recovery phrase, uninstall it, install `3.4.01` and restore.
 - lightwalletd `0.3.27` and the new wallets belong together. The DAO vote format changed. Update the wallet and that server together.
 - iOS asks for the PIN when sending, if Face ID is not set up. DAO transactions, and issuing or freezing a token, ask for the PIN on iOS.
 - A payment whose answer was lost is not offered again.
 - A wallet restored from its phrase finds payments to its other addresses.
 - On iOS, a restored wallet with an unknown birthday scans from the start. A ringing call no longer holds the lock off.
 - A payment link that asks for a token other than DRK is refused. It was paid in DRK.
+- On Android, a new PIN counts at once, DAO and token transactions ask for it, and long dialogs stay usable with large text.
+- Moonshine `3.4.1` and lightwalletd `0.3.27` have ready-made files for Linux again.
 
 ## **Version 3.4.00 (2026-12-26)**
 - Android and iOS `3.4.00` (`30400800`), desktop `3.4.0`, Moonshine `3.4.0`. Blackhawk `0.4.12`. lightwalletd `0.3.26`.
