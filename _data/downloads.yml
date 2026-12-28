@@ -34,13 +34,13 @@ linux:
 moonshine:
   repo: moonshine
   version: 3.3.4
-  source_version: 3.4.0
+  source_version: 3.4.1
   files:
     - { file: moonshine-VERSION-linux-x86_64.tar.gz, label: Linux binary, size: 13 MB }
 
 lightwalletd:
   repo: darkfi-lightwalletd
   version: 0.3.24
-  source_version: 0.3.26
+  source_version: 0.3.27
   files:
     - { file: darkfi-lightwalletd-VERSION-linux-x86_64.tar.gz, label: Linux binary, size: 4.5 MB }
