@@ -1,6 +1,6 @@
 # One place for versions and files. After a release, change the version, the sizes and the date.
 # VERSION in a file name is replaced by the version. Check that every link opens before you push.
-checked: 26 December 2026
+checked: 29 December 2026
 
 android:
   repo: nighthawk-android-wallet
@@ -10,21 +10,21 @@ android:
 
 macos:
   repo: nighthawk-desktop
-  version: 3.4.0
+  version: 3.4.1
   files:
     - { file: Nighthawk_VERSION_universal.dmg, label: Any Mac, size: 92 MB }
     - { file: Nighthawk_VERSION_aarch64.dmg, label: Apple silicon only, size: 45 MB }
 
 windows:
   repo: nighthawk-desktop
-  version: 3.4.0
+  version: 3.4.1
   files:
     - { file: Nighthawk_VERSION_x64.exe, label: Installer, size: 27 MB }
     - { file: Nighthawk_VERSION_windows_x64_portable.zip, label: Portable zip, size: 41 MB }
 
 linux:
   repo: nighthawk-desktop
-  version: 3.4.0
+  version: 3.4.1
   files:
     - { file: Nighthawk_VERSION_amd64.AppImage, label: AppImage, size: 117 MB }
     - { file: Nighthawk_VERSION_amd64.deb, label: .deb, size: 47 MB }
