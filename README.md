@@ -2,6 +2,8 @@
 
 The website of Nighthawk Wallet. GitHub Pages builds it with [Jekyll](https://jekyllrb.com) from the `master` branch and serves it at the domain in `CNAME`. A push to `master` is live a minute later.
 
+**Current status (2026-12-29):** changelog lists Android/iOS `3.4.01`, desktop `3.4.1`, Moonshine `3.4.1`, and lightwalletd `0.3.27`. `_data/downloads.yml` lists Android `3.4.01`, desktop `3.4.1`, Moonshine `3.4.1`, and lightwalletd `0.3.27`. The public TestFlight join link is `testflight_link` in `_config.yml`.
+
 ## What to edit
 
 | Change | File |
