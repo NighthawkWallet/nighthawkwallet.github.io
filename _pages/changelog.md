@@ -6,6 +6,15 @@ include_in_header: true
 
 # Changelog
 
+## **Version 3.5.00 (2026-12-30)**
+- Android and iOS `3.5.00` (`30500800`), desktop `3.5.0`, Moonshine `3.5.0`. Blackhawk `0.4.14`. lightwalletd `0.3.28`.
+- Adds UnifOMR v4 wallet sync across Android, iOS, desktop, Moonshine, Blackhawk, and `darkfi-lightwalletd` (proto `4.0.0`). Update your wallet and lightwalletd server together.
+- Hardens DAO vote verification: fails closed if `darkfi-lightwalletd` does not advertise `dao_vote_commitments`, and rewinds before purging unverified DAO vote records on upgrade.
+- Tightens transport and network safety: refuses uninitialized loopback proxy ports in desktop mining, preserves mainnet server preferences on recovery, and migrates desktop preferences to opt-in `unifOmrV4`.
+- Strengthens Moonshine reorg anchor checks across v4 OMR snapshot heights and improves real-server sync reliability.
+- Fixes iOS chat contact safety: prevents an unverified contact key from being overwritten by another key and clears a scanned wallet address when a contact key changes.
+- Fixes Android chat and wallet reliability issues from the 2026-12-29 review pass.
+
 ## **Version 3.4.01 (2026-12-29)**
 - Android and iOS `3.4.01` (`30400801`), desktop `3.4.1`, Moonshine `3.4.1`. Blackhawk `0.4.13`. lightwalletd `0.3.27`.
 - **Android: update if you have `3.4.00`.** Its first sync started over every 20 seconds until it was connected, so a long sync never ended.
